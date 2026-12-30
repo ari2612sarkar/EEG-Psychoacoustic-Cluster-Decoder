@@ -1,6 +1,6 @@
 # EEG Psychoacoustic Cluster Decoder
 
-B.Tech project: predict which of four **psychoacoustic sound clusters** a listener is hearing from
+Predict which of four **psychoacoustic sound clusters** a listener is hearing from
 **14-channel EEG band power**. Recordings of Kolkata street sounds were grouped by hierarchical clustering on
 loudness, sharpness, roughness and fluctuation strength; 13 listeners heard 5 clips of each cluster while wearing an
 Emotiv EPOC X headset (260 trials, chance = 25 %).
