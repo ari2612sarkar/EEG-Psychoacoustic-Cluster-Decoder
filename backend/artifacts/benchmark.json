@@ -1,0 +1,5484 @@
+{
+ "generated_at": "2026-11-03T04:40:11+00:00",
+ "quick": false,
+ "n_trials": 260,
+ "chance": 0.25,
+ "threshold_p05": 0.3,
+ "schemes": {
+  "loso": "Leave-one-subject-out",
+  "lco": "Leave-clips-out",
+  "skf": "Stratified 10-fold"
+ },
+ "feature_sets": {
+  "A": {
+   "label": "Engineered (245), per-subject z-score",
+   "description": "log power + relative power + ratios + asymmetry, z-scored within each subject. Pre-declared."
+  },
+  "B": {
+   "label": "Relative band power (70), no normalisation",
+   "description": "band / total power for 14 channels x 5 bands. Best representation in the ablation."
+  }
+ },
+ "ablation": [
+  {
+   "feature_set": "absolute power (70)",
+   "normalisation": "none",
+   "scheme": "loso",
+   "model": "LR",
+   "accuracy": 0.261538
+  },
+  {
+   "feature_set": "absolute power (70)",
+   "normalisation": "none",
+   "scheme": "loso",
+   "model": "SVM-RBF",
+   "accuracy": 0.292308
+  },
+  {
+   "feature_set": "absolute power (70)",
+   "normalisation": "none",
+   "scheme": "loso",
+   "model": "RF",
+   "accuracy": 0.238462
+  },
+  {
+   "feature_set": "absolute power (70)",
+   "normalisation": "none",
+   "scheme": "lco",
+   "model": "LR",
+   "accuracy": 0.226923
+  },
+  {
+   "feature_set": "absolute power (70)",
+   "normalisation": "none",
+   "scheme": "lco",
+   "model": "SVM-RBF",
+   "accuracy": 0.269231
+  },
+  {
+   "feature_set": "absolute power (70)",
+   "normalisation": "none",
+   "scheme": "lco",
+   "model": "RF",
+   "accuracy": 0.242308
+  },
+  {
+   "feature_set": "absolute power (70)",
+   "normalisation": "subject z",
+   "scheme": "loso",
+   "model": "LR",
+   "accuracy": 0.253846
+  },
+  {
+   "feature_set": "absolute power (70)",
+   "normalisation": "subject z",
+   "scheme": "loso",
+   "model": "SVM-RBF",
+   "accuracy": 0.223077
+  },
+  {
+   "feature_set": "absolute power (70)",
+   "normalisation": "subject z",
+   "scheme": "loso",
+   "model": "RF",
+   "accuracy": 0.215385
+  },
+  {
+   "feature_set": "absolute power (70)",
+   "normalisation": "subject z",
+   "scheme": "lco",
+   "model": "LR",
+   "accuracy": 0.230769
+  },
+  {
+   "feature_set": "absolute power (70)",
+   "normalisation": "subject z",
+   "scheme": "lco",
+   "model": "SVM-RBF",
+   "accuracy": 0.230769
+  },
+  {
+   "feature_set": "absolute power (70)",
+   "normalisation": "subject z",
+   "scheme": "lco",
+   "model": "RF",
+   "accuracy": 0.188462
+  },
+  {
+   "feature_set": "log power (70)",
+   "normalisation": "none",
+   "scheme": "loso",
+   "model": "LR",
+   "accuracy": 0.25
+  },
+  {
+   "feature_set": "log power (70)",
+   "normalisation": "none",
+   "scheme": "loso",
+   "model": "SVM-RBF",
+   "accuracy": 0.25
+  },
+  {
+   "feature_set": "log power (70)",
+   "normalisation": "none",
+   "scheme": "loso",
+   "model": "RF",
+   "accuracy": 0.230769
+  },
+  {
+   "feature_set": "log power (70)",
+   "normalisation": "none",
+   "scheme": "lco",
+   "model": "LR",
+   "accuracy": 0.238462
+  },
+  {
+   "feature_set": "log power (70)",
+   "normalisation": "none",
+   "scheme": "lco",
+   "model": "SVM-RBF",
+   "accuracy": 0.242308
+  },
+  {
+   "feature_set": "log power (70)",
+   "normalisation": "none",
+   "scheme": "lco",
+   "model": "RF",
+   "accuracy": 0.238462
+  },
+  {
+   "feature_set": "log power (70)",
+   "normalisation": "subject z",
+   "scheme": "loso",
+   "model": "LR",
+   "accuracy": 0.257692
+  },
+  {
+   "feature_set": "log power (70)",
+   "normalisation": "subject z",
+   "scheme": "loso",
+   "model": "SVM-RBF",
+   "accuracy": 0.238462
+  },
+  {
+   "feature_set": "log power (70)",
+   "normalisation": "subject z",
+   "scheme": "loso",
+   "model": "RF",
+   "accuracy": 0.246154
+  },
+  {
+   "feature_set": "log power (70)",
+   "normalisation": "subject z",
+   "scheme": "lco",
+   "model": "LR",
+   "accuracy": 0.211538
+  },
+  {
+   "feature_set": "log power (70)",
+   "normalisation": "subject z",
+   "scheme": "lco",
+   "model": "SVM-RBF",
+   "accuracy": 0.234615
+  },
+  {
+   "feature_set": "log power (70)",
+   "normalisation": "subject z",
+   "scheme": "lco",
+   "model": "RF",
+   "accuracy": 0.234615
+  },
+  {
+   "feature_set": "relative power (70)",
+   "normalisation": "none",
+   "scheme": "loso",
+   "model": "LR",
+   "accuracy": 0.288462
+  },
+  {
+   "feature_set": "relative power (70)",
+   "normalisation": "none",
+   "scheme": "loso",
+   "model": "SVM-RBF",
+   "accuracy": 0.357692
+  },
+  {
+   "feature_set": "relative power (70)",
+   "normalisation": "none",
+   "scheme": "loso",
+   "model": "RF",
+   "accuracy": 0.307692
+  },
+  {
+   "feature_set": "relative power (70)",
+   "normalisation": "none",
+   "scheme": "lco",
+   "model": "LR",
+   "accuracy": 0.219231
+  },
+  {
+   "feature_set": "relative power (70)",
+   "normalisation": "none",
+   "scheme": "lco",
+   "model": "SVM-RBF",
+   "accuracy": 0.346154
+  },
+  {
+   "feature_set": "relative power (70)",
+   "normalisation": "none",
+   "scheme": "lco",
+   "model": "RF",
+   "accuracy": 0.25
+  },
+  {
+   "feature_set": "relative power (70)",
+   "normalisation": "subject z",
+   "scheme": "loso",
+   "model": "LR",
+   "accuracy": 0.296154
+  },
+  {
+   "feature_set": "relative power (70)",
+   "normalisation": "subject z",
+   "scheme": "loso",
+   "model": "SVM-RBF",
+   "accuracy": 0.276923
+  },
+  {
+   "feature_set": "relative power (70)",
+   "normalisation": "subject z",
+   "scheme": "loso",
+   "model": "RF",
+   "accuracy": 0.292308
+  },
+  {
+   "feature_set": "relative power (70)",
+   "normalisation": "subject z",
+   "scheme": "lco",
+   "model": "LR",
+   "accuracy": 0.242308
+  },
+  {
+   "feature_set": "relative power (70)",
+   "normalisation": "subject z",
+   "scheme": "lco",
+   "model": "SVM-RBF",
+   "accuracy": 0.253846
+  },
+  {
+   "feature_set": "relative power (70)",
+   "normalisation": "subject z",
+   "scheme": "lco",
+   "model": "RF",
+   "accuracy": 0.284615
+  },
+  {
+   "feature_set": "EC-baseline dB (70)",
+   "normalisation": "none",
+   "scheme": "loso",
+   "model": "LR",
+   "accuracy": 0.253846
+  },
+  {
+   "feature_set": "EC-baseline dB (70)",
+   "normalisation": "none",
+   "scheme": "loso",
+   "model": "SVM-RBF",
+   "accuracy": 0.273077
+  },
+  {
+   "feature_set": "EC-baseline dB (70)",
+   "normalisation": "none",
+   "scheme": "loso",
+   "model": "RF",
+   "accuracy": 0.280769
+  },
+  {
+   "feature_set": "EC-baseline dB (70)",
+   "normalisation": "none",
+   "scheme": "lco",
+   "model": "LR",
+   "accuracy": 0.207692
+  },
+  {
+   "feature_set": "EC-baseline dB (70)",
+   "normalisation": "none",
+   "scheme": "lco",
+   "model": "SVM-RBF",
+   "accuracy": 0.238462
+  },
+  {
+   "feature_set": "EC-baseline dB (70)",
+   "normalisation": "none",
+   "scheme": "lco",
+   "model": "RF",
+   "accuracy": 0.226923
+  },
+  {
+   "feature_set": "EC-baseline dB (70)",
+   "normalisation": "subject z",
+   "scheme": "loso",
+   "model": "LR",
+   "accuracy": 0.257692
+  },
+  {
+   "feature_set": "EC-baseline dB (70)",
+   "normalisation": "subject z",
+   "scheme": "loso",
+   "model": "SVM-RBF",
+   "accuracy": 0.238462
+  },
+  {
+   "feature_set": "EC-baseline dB (70)",
+   "normalisation": "subject z",
+   "scheme": "loso",
+   "model": "RF",
+   "accuracy": 0.246154
+  },
+  {
+   "feature_set": "EC-baseline dB (70)",
+   "normalisation": "subject z",
+   "scheme": "lco",
+   "model": "LR",
+   "accuracy": 0.211538
+  },
+  {
+   "feature_set": "EC-baseline dB (70)",
+   "normalisation": "subject z",
+   "scheme": "lco",
+   "model": "SVM-RBF",
+   "accuracy": 0.234615
+  },
+  {
+   "feature_set": "EC-baseline dB (70)",
+   "normalisation": "subject z",
+   "scheme": "lco",
+   "model": "RF",
+   "accuracy": 0.234615
+  },
+  {
+   "feature_set": "EO-baseline dB (70)",
+   "normalisation": "none",
+   "scheme": "loso",
+   "model": "LR",
+   "accuracy": 0.242308
+  },
+  {
+   "feature_set": "EO-baseline dB (70)",
+   "normalisation": "none",
+   "scheme": "loso",
+   "model": "SVM-RBF",
+   "accuracy": 0.253846
+  },
+  {
+   "feature_set": "EO-baseline dB (70)",
+   "normalisation": "none",
+   "scheme": "loso",
+   "model": "RF",
+   "accuracy": 0.265385
+  },
+  {
+   "feature_set": "EO-baseline dB (70)",
+   "normalisation": "none",
+   "scheme": "lco",
+   "model": "LR",
+   "accuracy": 0.196154
+  },
+  {
+   "feature_set": "EO-baseline dB (70)",
+   "normalisation": "none",
+   "scheme": "lco",
+   "model": "SVM-RBF",
+   "accuracy": 0.230769
+  },
+  {
+   "feature_set": "EO-baseline dB (70)",
+   "normalisation": "none",
+   "scheme": "lco",
+   "model": "RF",
+   "accuracy": 0.219231
+  },
+  {
+   "feature_set": "EO-baseline dB (70)",
+   "normalisation": "subject z",
+   "scheme": "loso",
+   "model": "LR",
+   "accuracy": 0.257692
+  },
+  {
+   "feature_set": "EO-baseline dB (70)",
+   "normalisation": "subject z",
+   "scheme": "loso",
+   "model": "SVM-RBF",
+   "accuracy": 0.238462
+  },
+  {
+   "feature_set": "EO-baseline dB (70)",
+   "normalisation": "subject z",
+   "scheme": "loso",
+   "model": "RF",
+   "accuracy": 0.246154
+  },
+  {
+   "feature_set": "EO-baseline dB (70)",
+   "normalisation": "subject z",
+   "scheme": "lco",
+   "model": "LR",
+   "accuracy": 0.211538
+  },
+  {
+   "feature_set": "EO-baseline dB (70)",
+   "normalisation": "subject z",
+   "scheme": "lco",
+   "model": "SVM-RBF",
+   "accuracy": 0.234615
+  },
+  {
+   "feature_set": "EO-baseline dB (70)",
+   "normalisation": "subject z",
+   "scheme": "lco",
+   "model": "RF",
+   "accuracy": 0.234615
+  },
+  {
+   "feature_set": "log + relative (140)",
+   "normalisation": "none",
+   "scheme": "loso",
+   "model": "LR",
+   "accuracy": 0.280769
+  },
+  {
+   "feature_set": "log + relative (140)",
+   "normalisation": "none",
+   "scheme": "loso",
+   "model": "SVM-RBF",
+   "accuracy": 0.265385
+  },
+  {
+   "feature_set": "log + relative (140)",
+   "normalisation": "none",
+   "scheme": "loso",
+   "model": "RF",
+   "accuracy": 0.292308
+  },
+  {
+   "feature_set": "log + relative (140)",
+   "normalisation": "none",
+   "scheme": "lco",
+   "model": "LR",
+   "accuracy": 0.219231
+  },
+  {
+   "feature_set": "log + relative (140)",
+   "normalisation": "none",
+   "scheme": "lco",
+   "model": "SVM-RBF",
+   "accuracy": 0.273077
+  },
+  {
+   "feature_set": "log + relative (140)",
+   "normalisation": "none",
+   "scheme": "lco",
+   "model": "RF",
+   "accuracy": 0.265385
+  },
+  {
+   "feature_set": "log + relative (140)",
+   "normalisation": "subject z",
+   "scheme": "loso",
+   "model": "LR",
+   "accuracy": 0.261538
+  },
+  {
+   "feature_set": "log + relative (140)",
+   "normalisation": "subject z",
+   "scheme": "loso",
+   "model": "SVM-RBF",
+   "accuracy": 0.257692
+  },
+  {
+   "feature_set": "log + relative (140)",
+   "normalisation": "subject z",
+   "scheme": "loso",
+   "model": "RF",
+   "accuracy": 0.265385
+  },
+  {
+   "feature_set": "log + relative (140)",
+   "normalisation": "subject z",
+   "scheme": "lco",
+   "model": "LR",
+   "accuracy": 0.207692
+  },
+  {
+   "feature_set": "log + relative (140)",
+   "normalisation": "subject z",
+   "scheme": "lco",
+   "model": "SVM-RBF",
+   "accuracy": 0.242308
+  },
+  {
+   "feature_set": "log + relative (140)",
+   "normalisation": "subject z",
+   "scheme": "lco",
+   "model": "RF",
+   "accuracy": 0.211538
+  },
+  {
+   "feature_set": "engineered: log+rel+ratios+asym (245)",
+   "normalisation": "none",
+   "scheme": "loso",
+   "model": "LR",
+   "accuracy": 0.253846
+  },
+  {
+   "feature_set": "engineered: log+rel+ratios+asym (245)",
+   "normalisation": "none",
+   "scheme": "loso",
+   "model": "SVM-RBF",
+   "accuracy": 0.307692
+  },
+  {
+   "feature_set": "engineered: log+rel+ratios+asym (245)",
+   "normalisation": "none",
+   "scheme": "loso",
+   "model": "RF",
+   "accuracy": 0.280769
+  },
+  {
+   "feature_set": "engineered: log+rel+ratios+asym (245)",
+   "normalisation": "none",
+   "scheme": "lco",
+   "model": "LR",
+   "accuracy": 0.223077
+  },
+  {
+   "feature_set": "engineered: log+rel+ratios+asym (245)",
+   "normalisation": "none",
+   "scheme": "lco",
+   "model": "SVM-RBF",
+   "accuracy": 0.288462
+  },
+  {
+   "feature_set": "engineered: log+rel+ratios+asym (245)",
+   "normalisation": "none",
+   "scheme": "lco",
+   "model": "RF",
+   "accuracy": 0.257692
+  },
+  {
+   "feature_set": "engineered: log+rel+ratios+asym (245)",
+   "normalisation": "subject z",
+   "scheme": "loso",
+   "model": "LR",
+   "accuracy": 0.242308
+  },
+  {
+   "feature_set": "engineered: log+rel+ratios+asym (245)",
+   "normalisation": "subject z",
+   "scheme": "loso",
+   "model": "SVM-RBF",
+   "accuracy": 0.280769
+  },
+  {
+   "feature_set": "engineered: log+rel+ratios+asym (245)",
+   "normalisation": "subject z",
+   "scheme": "loso",
+   "model": "RF",
+   "accuracy": 0.292308
+  },
+  {
+   "feature_set": "engineered: log+rel+ratios+asym (245)",
+   "normalisation": "subject z",
+   "scheme": "lco",
+   "model": "LR",
+   "accuracy": 0.234615
+  },
+  {
+   "feature_set": "engineered: log+rel+ratios+asym (245)",
+   "normalisation": "subject z",
+   "scheme": "lco",
+   "model": "SVM-RBF",
+   "accuracy": 0.276923
+  },
+  {
+   "feature_set": "engineered: log+rel+ratios+asym (245)",
+   "normalisation": "subject z",
+   "scheme": "lco",
+   "model": "RF",
+   "accuracy": 0.269231
+  },
+  {
+   "feature_set": "engineered + regions + total (279)",
+   "normalisation": "none",
+   "scheme": "loso",
+   "model": "LR",
+   "accuracy": 0.257692
+  },
+  {
+   "feature_set": "engineered + regions + total (279)",
+   "normalisation": "none",
+   "scheme": "loso",
+   "model": "SVM-RBF",
+   "accuracy": 0.296154
+  },
+  {
+   "feature_set": "engineered + regions + total (279)",
+   "normalisation": "none",
+   "scheme": "loso",
+   "model": "RF",
+   "accuracy": 0.265385
+  },
+  {
+   "feature_set": "engineered + regions + total (279)",
+   "normalisation": "none",
+   "scheme": "lco",
+   "model": "LR",
+   "accuracy": 0.226923
+  },
+  {
+   "feature_set": "engineered + regions + total (279)",
+   "normalisation": "none",
+   "scheme": "lco",
+   "model": "SVM-RBF",
+   "accuracy": 0.273077
+  },
+  {
+   "feature_set": "engineered + regions + total (279)",
+   "normalisation": "none",
+   "scheme": "lco",
+   "model": "RF",
+   "accuracy": 0.230769
+  },
+  {
+   "feature_set": "engineered + regions + total (279)",
+   "normalisation": "subject z",
+   "scheme": "loso",
+   "model": "LR",
+   "accuracy": 0.242308
+  },
+  {
+   "feature_set": "engineered + regions + total (279)",
+   "normalisation": "subject z",
+   "scheme": "loso",
+   "model": "SVM-RBF",
+   "accuracy": 0.265385
+  },
+  {
+   "feature_set": "engineered + regions + total (279)",
+   "normalisation": "subject z",
+   "scheme": "loso",
+   "model": "RF",
+   "accuracy": 0.253846
+  },
+  {
+   "feature_set": "engineered + regions + total (279)",
+   "normalisation": "subject z",
+   "scheme": "lco",
+   "model": "LR",
+   "accuracy": 0.230769
+  },
+  {
+   "feature_set": "engineered + regions + total (279)",
+   "normalisation": "subject z",
+   "scheme": "lco",
+   "model": "SVM-RBF",
+   "accuracy": 0.273077
+  },
+  {
+   "feature_set": "engineered + regions + total (279)",
+   "normalisation": "subject z",
+   "scheme": "lco",
+   "model": "RF",
+   "accuracy": 0.223077
+  },
+  {
+   "feature_set": "all original columns (574)",
+   "normalisation": "none",
+   "scheme": "loso",
+   "model": "LR",
+   "accuracy": 0.269231
+  },
+  {
+   "feature_set": "all original columns (574)",
+   "normalisation": "none",
+   "scheme": "loso",
+   "model": "SVM-RBF",
+   "accuracy": 0.319231
+  },
+  {
+   "feature_set": "all original columns (574)",
+   "normalisation": "none",
+   "scheme": "loso",
+   "model": "RF",
+   "accuracy": 0.315385
+  },
+  {
+   "feature_set": "all original columns (574)",
+   "normalisation": "none",
+   "scheme": "lco",
+   "model": "LR",
+   "accuracy": 0.203846
+  },
+  {
+   "feature_set": "all original columns (574)",
+   "normalisation": "none",
+   "scheme": "lco",
+   "model": "SVM-RBF",
+   "accuracy": 0.276923
+  },
+  {
+   "feature_set": "all original columns (574)",
+   "normalisation": "none",
+   "scheme": "lco",
+   "model": "RF",
+   "accuracy": 0.238462
+  },
+  {
+   "feature_set": "all original columns (574)",
+   "normalisation": "subject z",
+   "scheme": "loso",
+   "model": "LR",
+   "accuracy": 0.253846
+  },
+  {
+   "feature_set": "all original columns (574)",
+   "normalisation": "subject z",
+   "scheme": "loso",
+   "model": "SVM-RBF",
+   "accuracy": 0.25
+  },
+  {
+   "feature_set": "all original columns (574)",
+   "normalisation": "subject z",
+   "scheme": "loso",
+   "model": "RF",
+   "accuracy": 0.246154
+  },
+  {
+   "feature_set": "all original columns (574)",
+   "normalisation": "subject z",
+   "scheme": "lco",
+   "model": "LR",
+   "accuracy": 0.238462
+  },
+  {
+   "feature_set": "all original columns (574)",
+   "normalisation": "subject z",
+   "scheme": "lco",
+   "model": "SVM-RBF",
+   "accuracy": 0.223077
+  },
+  {
+   "feature_set": "all original columns (574)",
+   "normalisation": "subject z",
+   "scheme": "lco",
+   "model": "RF",
+   "accuracy": 0.230769
+  }
+ ],
+ "models": [
+  {
+   "feature_set": "A",
+   "scheme": "loso",
+   "model_key": "logreg_l2",
+   "model": "Logistic Regression (L2)",
+   "family": "linear",
+   "accuracy": 0.223077,
+   "macro_f1": 0.221,
+   "balanced_assignment": 0.223077,
+   "params": [
+    {
+     "clf__C": 0.001
+    },
+    {
+     "clf__C": 0.01
+    },
+    {
+     "clf__C": 0.1
+    },
+    {
+     "clf__C": 0.01
+    },
+    {
+     "clf__C": 1
+    },
+    {
+     "clf__C": 0.001
+    },
+    {
+     "clf__C": 0.001
+    },
+    {
+     "clf__C": 0.1
+    },
+    {
+     "clf__C": 0.01
+    },
+    {
+     "clf__C": 0.01
+    },
+    {
+     "clf__C": 0.001
+    },
+    {
+     "clf__C": 0.01
+    },
+    {
+     "clf__C": 0.001
+    }
+   ],
+   "seconds": 3.1
+  },
+  {
+   "feature_set": "A",
+   "scheme": "loso",
+   "model_key": "logreg_l1",
+   "model": "Logistic Regression (L1)",
+   "family": "linear",
+   "accuracy": 0.253846,
+   "macro_f1": 0.2432,
+   "balanced_assignment": 0.261538,
+   "params": [
+    {
+     "clf__C": 0.05
+    },
+    {
+     "clf__C": 0.2
+    },
+    {
+     "clf__C": 0.02
+    },
+    {
+     "clf__C": 0.02
+    },
+    {
+     "clf__C": 0.02
+    },
+    {
+     "clf__C": 0.05
+    },
+    {
+     "clf__C": 0.05
+    },
+    {
+     "clf__C": 0.05
+    },
+    {
+     "clf__C": 0.2
+    },
+    {
+     "clf__C": 0.2
+    },
+    {
+     "clf__C": 0.2
+    },
+    {
+     "clf__C": 0.2
+    },
+    {
+     "clf__C": 0.2
+    }
+   ],
+   "seconds": 43.6
+  },
+  {
+   "feature_set": "A",
+   "scheme": "loso",
+   "model_key": "lda",
+   "model": "Shrinkage LDA",
+   "family": "linear",
+   "accuracy": 0.223077,
+   "macro_f1": 0.2224,
+   "balanced_assignment": 0.226923,
+   "params": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+   ],
+   "seconds": 0.3
+  },
+  {
+   "feature_set": "A",
+   "scheme": "loso",
+   "model_key": "svm_rbf",
+   "model": "SVM (RBF)",
+   "family": "kernel",
+   "accuracy": 0.276923,
+   "macro_f1": 0.2766,
+   "balanced_assignment": 0.284615,
+   "params": [
+    {
+     "clf__C": 10,
+     "clf__gamma": "scale"
+    },
+    {
+     "clf__C": 10,
+     "clf__gamma": "scale"
+    },
+    {
+     "clf__C": 0.1,
+     "clf__gamma": "scale"
+    },
+    {
+     "clf__C": 10,
+     "clf__gamma": "scale"
+    },
+    {
+     "clf__C": 10,
+     "clf__gamma": "scale"
+    },
+    {
+     "clf__C": 10,
+     "clf__gamma": "scale"
+    },
+    {
+     "clf__C": 10,
+     "clf__gamma": "scale"
+    },
+    {
+     "clf__C": 0.1,
+     "clf__gamma": 0.001
+    },
+    {
+     "clf__C": 1,
+     "clf__gamma": 0.001
+    },
+    {
+     "clf__C": 0.1,
+     "clf__gamma": "scale"
+    },
+    {
+     "clf__C": 10,
+     "clf__gamma": "scale"
+    },
+    {
+     "clf__C": 10,
+     "clf__gamma": "scale"
+    },
+    {
+     "clf__C": 10,
+     "clf__gamma": "scale"
+    }
+   ],
+   "seconds": 2.9
+  },
+  {
+   "feature_set": "A",
+   "scheme": "loso",
+   "model_key": "svm_linear",
+   "model": "SVM (linear)",
+   "family": "kernel",
+   "accuracy": 0.269231,
+   "macro_f1": 0.2298,
+   "balanced_assignment": 0.276923,
+   "params": [
+    {
+     "clf__C": 0.0001
+    },
+    {
+     "clf__C": 0.0001
+    },
+    {
+     "clf__C": 0.01
+    },
+    {
+     "clf__C": 0.0001
+    },
+    {
+     "clf__C": 0.0001
+    },
+    {
+     "clf__C": 0.0001
+    },
+    {
+     "clf__C": 0.0001
+    },
+    {
+     "clf__C": 0.001
+    },
+    {
+     "clf__C": 0.0001
+    },
+    {
+     "clf__C": 0.0001
+    },
+    {
+     "clf__C": 0.0001
+    },
+    {
+     "clf__C": 0.001
+    },
+    {
+     "clf__C": 0.0001
+    }
+   ],
+   "seconds": 1.1
+  },
+  {
+   "feature_set": "A",
+   "scheme": "loso",
+   "model_key": "knn",
+   "model": "k-NN",
+   "family": "instance",
+   "accuracy": 0.257692,
+   "macro_f1": 0.2498,
+   "balanced_assignment": 0.284615,
+   "params": [
+    {
+     "clf__n_neighbors": 5
+    },
+    {
+     "clf__n_neighbors": 31
+    },
+    {
+     "clf__n_neighbors": 15
+    },
+    {
+     "clf__n_neighbors": 31
+    },
+    {
+     "clf__n_neighbors": 5
+    },
+    {
+     "clf__n_neighbors": 5
+    },
+    {
+     "clf__n_neighbors": 5
+    },
+    {
+     "clf__n_neighbors": 31
+    },
+    {
+     "clf__n_neighbors": 5
+    },
+    {
+     "clf__n_neighbors": 5
+    },
+    {
+     "clf__n_neighbors": 5
+    },
+    {
+     "clf__n_neighbors": 31
+    },
+    {
+     "clf__n_neighbors": 5
+    }
+   ],
+   "seconds": 0.6
+  },
+  {
+   "feature_set": "A",
+   "scheme": "loso",
+   "model_key": "gnb",
+   "model": "Gaussian Naive Bayes",
+   "family": "probabilistic",
+   "accuracy": 0.273077,
+   "macro_f1": 0.2714,
+   "balanced_assignment": 0.284615,
+   "params": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+   ],
+   "seconds": 0.1
+  },
+  {
+   "feature_set": "A",
+   "scheme": "loso",
+   "model_key": "pca_lr",
+   "model": "PCA + Logistic Regression",
+   "family": "pca",
+   "accuracy": 0.253846,
+   "macro_f1": 0.2505,
+   "balanced_assignment": 0.284615,
+   "params": [
+    {
+     "clf__C": 0.01,
+     "pca__n_components": 5
+    },
+    {
+     "clf__C": 1,
+     "pca__n_components": 10
+    },
+    {
+     "clf__C": 1,
+     "pca__n_components": 20
+    },
+    {
+     "clf__C": 1,
+     "pca__n_components": 40
+    },
+    {
+     "clf__C": 1,
+     "pca__n_components": 5
+    },
+    {
+     "clf__C": 1,
+     "pca__n_components": 20
+    },
+    {
+     "clf__C": 0.01,
+     "pca__n_components": 5
+    },
+    {
+     "clf__C": 0.01,
+     "pca__n_components": 5
+    },
+    {
+     "clf__C": 1,
+     "pca__n_components": 40
+    },
+    {
+     "clf__C": 0.01,
+     "pca__n_components": 5
+    },
+    {
+     "clf__C": 1,
+     "pca__n_components": 20
+    },
+    {
+     "clf__C": 1,
+     "pca__n_components": 5
+    },
+    {
+     "clf__C": 1,
+     "pca__n_components": 5
+    }
+   ],
+   "seconds": 5.9
+  },
+  {
+   "feature_set": "A",
+   "scheme": "loso",
+   "model_key": "pca_svm",
+   "model": "PCA + SVM (RBF)",
+   "family": "pca",
+   "accuracy": 0.219231,
+   "macro_f1": 0.2173,
+   "balanced_assignment": 0.207692,
+   "params": [
+    {
+     "clf__C": 10,
+     "pca__n_components": 20
+    },
+    {
+     "clf__C": 10,
+     "pca__n_components": 5
+    },
+    {
+     "clf__C": 0.1,
+     "pca__n_components": 5
+    },
+    {
+     "clf__C": 10,
+     "pca__n_components": 20
+    },
+    {
+     "clf__C": 10,
+     "pca__n_components": 20
+    },
+    {
+     "clf__C": 10,
+     "pca__n_components": 20
+    },
+    {
+     "clf__C": 10,
+     "pca__n_components": 10
+    },
+    {
+     "clf__C": 0.1,
+     "pca__n_components": 20
+    },
+    {
+     "clf__C": 1,
+     "pca__n_components": 10
+    },
+    {
+     "clf__C": 1,
+     "pca__n_components": 5
+    },
+    {
+     "clf__C": 10,
+     "pca__n_components": 20
+    },
+    {
+     "clf__C": 0.1,
+     "pca__n_components": 5
+    },
+    {
+     "clf__C": 0.1,
+     "pca__n_components": 20
+    }
+   ],
+   "seconds": 5.1
+  },
+  {
+   "feature_set": "A",
+   "scheme": "loso",
+   "model_key": "anova_lr",
+   "model": "ANOVA top-k + Logistic Regression",
+   "family": "selection",
+   "accuracy": 0.265385,
+   "macro_f1": 0.2613,
+   "balanced_assignment": 0.273077,
+   "params": [
+    {
+     "clf__C": 0.01,
+     "sel__k": 50
+    },
+    {
+     "clf__C": 1,
+     "sel__k": 5
+    },
+    {
+     "clf__C": 1,
+     "sel__k": 25
+    },
+    {
+     "clf__C": 0.01,
+     "sel__k": 10
+    },
+    {
+     "clf__C": 0.01,
+     "sel__k": 5
+    },
+    {
+     "clf__C": 1,
+     "sel__k": 5
+    },
+    {
+     "clf__C": 1,
+     "sel__k": 5
+    },
+    {
+     "clf__C": 0.01,
+     "sel__k": 10
+    },
+    {
+     "clf__C": 0.01,
+     "sel__k": 10
+    },
+    {
+     "clf__C": 0.01,
+     "sel__k": 10
+    },
+    {
+     "clf__C": 0.01,
+     "sel__k": 25
+    },
+    {
+     "clf__C": 0.01,
+     "sel__k": 25
+    },
+    {
+     "clf__C": 0.01,
+     "sel__k": 10
+    }
+   ],
+   "seconds": 3.7
+  },
+  {
+   "feature_set": "A",
+   "scheme": "loso",
+   "model_key": "mlp",
+   "model": "Neural network (MLP)",
+   "family": "neural",
+   "accuracy": 0.253846,
+   "macro_f1": 0.2445,
+   "balanced_assignment": 0.273077,
+   "params": [
+    {
+     "clf__alpha": 0.01,
+     "clf__hidden_layer_sizes": [
+      128,
+      64
+     ]
+    },
+    {
+     "clf__alpha": 1.0,
+     "clf__hidden_layer_sizes": [
+      128,
+      64
+     ]
+    },
+    {
+     "clf__alpha": 0.01,
+     "clf__hidden_layer_sizes": [
+      128,
+      64
+     ]
+    },
+    {
+     "clf__alpha": 1.0,
+     "clf__hidden_layer_sizes": [
+      128,
+      64
+     ]
+    },
+    {
+     "clf__alpha": 1.0,
+     "clf__hidden_layer_sizes": [
+      128,
+      64
+     ]
+    },
+    {
+     "clf__alpha": 1.0,
+     "clf__hidden_layer_sizes": [
+      128,
+      64
+     ]
+    },
+    {
+     "clf__alpha": 1.0,
+     "clf__hidden_layer_sizes": [
+      128,
+      64
+     ]
+    },
+    {
+     "clf__alpha": 1.0,
+     "clf__hidden_layer_sizes": [
+      32
+     ]
+    },
+    {
+     "clf__alpha": 0.01,
+     "clf__hidden_layer_sizes": [
+      128,
+      64
+     ]
+    },
+    {
+     "clf__alpha": 0.01,
+     "clf__hidden_layer_sizes": [
+      128,
+      64
+     ]
+    },
+    {
+     "clf__alpha": 0.01,
+     "clf__hidden_layer_sizes": [
+      128,
+      64
+     ]
+    },
+    {
+     "clf__alpha": 1.0,
+     "clf__hidden_layer_sizes": [
+      128,
+      64
+     ]
+    },
+    {
+     "clf__alpha": 0.01,
+     "clf__hidden_layer_sizes": [
+      128,
+      64
+     ]
+    }
+   ],
+   "seconds": 14.2
+  },
+  {
+   "feature_set": "A",
+   "scheme": "loso",
+   "model_key": "random_forest",
+   "model": "Random Forest",
+   "family": "trees",
+   "accuracy": 0.253846,
+   "macro_f1": 0.2529,
+   "balanced_assignment": 0.284615,
+   "params": [
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 5
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 5
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 5
+    }
+   ],
+   "seconds": 45.7
+  },
+  {
+   "feature_set": "A",
+   "scheme": "loso",
+   "model_key": "extra_trees",
+   "model": "Extra Trees",
+   "family": "trees",
+   "accuracy": 0.280769,
+   "macro_f1": 0.2797,
+   "balanced_assignment": 0.3,
+   "params": [
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 5
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 5
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 5
+    }
+   ],
+   "seconds": 34.0
+  },
+  {
+   "feature_set": "A",
+   "scheme": "loso",
+   "model_key": "adaboost",
+   "model": "AdaBoost",
+   "family": "boosting",
+   "accuracy": 0.273077,
+   "macro_f1": 0.269,
+   "balanced_assignment": 0.284615,
+   "params": [
+    {
+     "learning_rate": 0.5,
+     "n_estimators": 200
+    },
+    {
+     "learning_rate": 0.5,
+     "n_estimators": 200
+    },
+    {
+     "learning_rate": 0.1,
+     "n_estimators": 200
+    },
+    {
+     "learning_rate": 0.1,
+     "n_estimators": 200
+    },
+    {
+     "learning_rate": 0.1,
+     "n_estimators": 200
+    },
+    {
+     "learning_rate": 0.5,
+     "n_estimators": 200
+    },
+    {
+     "learning_rate": 0.5,
+     "n_estimators": 200
+    },
+    {
+     "learning_rate": 0.5,
+     "n_estimators": 200
+    },
+    {
+     "learning_rate": 0.1,
+     "n_estimators": 200
+    },
+    {
+     "learning_rate": 0.5,
+     "n_estimators": 200
+    },
+    {
+     "learning_rate": 0.1,
+     "n_estimators": 200
+    },
+    {
+     "learning_rate": 0.5,
+     "n_estimators": 200
+    },
+    {
+     "learning_rate": 0.5,
+     "n_estimators": 200
+    }
+   ],
+   "seconds": 87.5
+  },
+  {
+   "feature_set": "A",
+   "scheme": "loso",
+   "model_key": "hist_gb",
+   "model": "Gradient Boosting (HistGB)",
+   "family": "boosting",
+   "accuracy": 0.315385,
+   "macro_f1": 0.3154,
+   "balanced_assignment": 0.319231,
+   "params": [
+    {
+     "max_depth": 3,
+     "max_iter": 150
+    },
+    {
+     "max_depth": 3,
+     "max_iter": 150
+    },
+    {
+     "max_depth": 2,
+     "max_iter": 150
+    },
+    {
+     "max_depth": 2,
+     "max_iter": 150
+    },
+    {
+     "max_depth": 3,
+     "max_iter": 150
+    },
+    {
+     "max_depth": 2,
+     "max_iter": 150
+    },
+    {
+     "max_depth": 2,
+     "max_iter": 150
+    },
+    {
+     "max_depth": 2,
+     "max_iter": 150
+    },
+    {
+     "max_depth": 3,
+     "max_iter": 150
+    },
+    {
+     "max_depth": 2,
+     "max_iter": 150
+    },
+    {
+     "max_depth": 3,
+     "max_iter": 150
+    },
+    {
+     "max_depth": 2,
+     "max_iter": 150
+    },
+    {
+     "max_depth": 2,
+     "max_iter": 150
+    }
+   ],
+   "seconds": 81.2
+  },
+  {
+   "feature_set": "A",
+   "scheme": "loso",
+   "model_key": "xgboost",
+   "model": "XGBoost",
+   "family": "boosting",
+   "accuracy": 0.276923,
+   "macro_f1": 0.2766,
+   "balanced_assignment": 0.307692,
+   "params": [
+    {
+     "est__max_depth": 4,
+     "est__n_estimators": 200
+    },
+    {
+     "est__max_depth": 2,
+     "est__n_estimators": 200
+    },
+    {
+     "est__max_depth": 4,
+     "est__n_estimators": 200
+    },
+    {
+     "est__max_depth": 4,
+     "est__n_estimators": 200
+    },
+    {
+     "est__max_depth": 2,
+     "est__n_estimators": 200
+    },
+    {
+     "est__max_depth": 4,
+     "est__n_estimators": 200
+    },
+    {
+     "est__max_depth": 2,
+     "est__n_estimators": 200
+    },
+    {
+     "est__max_depth": 2,
+     "est__n_estimators": 200
+    },
+    {
+     "est__max_depth": 4,
+     "est__n_estimators": 200
+    },
+    {
+     "est__max_depth": 2,
+     "est__n_estimators": 200
+    },
+    {
+     "est__max_depth": 2,
+     "est__n_estimators": 200
+    },
+    {
+     "est__max_depth": 2,
+     "est__n_estimators": 200
+    },
+    {
+     "est__max_depth": 4,
+     "est__n_estimators": 200
+    }
+   ],
+   "seconds": 35.9
+  },
+  {
+   "feature_set": "A",
+   "scheme": "loso",
+   "model_key": "lightgbm",
+   "model": "LightGBM",
+   "family": "boosting",
+   "accuracy": 0.315385,
+   "macro_f1": 0.3157,
+   "balanced_assignment": 0.307692,
+   "params": [
+    {
+     "n_estimators": 200,
+     "num_leaves": 4
+    },
+    {
+     "n_estimators": 200,
+     "num_leaves": 8
+    },
+    {
+     "n_estimators": 200,
+     "num_leaves": 8
+    },
+    {
+     "n_estimators": 200,
+     "num_leaves": 8
+    },
+    {
+     "n_estimators": 200,
+     "num_leaves": 8
+    },
+    {
+     "n_estimators": 200,
+     "num_leaves": 8
+    },
+    {
+     "n_estimators": 200,
+     "num_leaves": 8
+    },
+    {
+     "n_estimators": 200,
+     "num_leaves": 4
+    },
+    {
+     "n_estimators": 200,
+     "num_leaves": 8
+    },
+    {
+     "n_estimators": 200,
+     "num_leaves": 4
+    },
+    {
+     "n_estimators": 200,
+     "num_leaves": 8
+    },
+    {
+     "n_estimators": 200,
+     "num_leaves": 4
+    },
+    {
+     "n_estimators": 200,
+     "num_leaves": 4
+    }
+   ],
+   "seconds": 41.4
+  },
+  {
+   "feature_set": "A",
+   "scheme": "loso",
+   "model_key": "catboost",
+   "model": "CatBoost",
+   "family": "boosting",
+   "accuracy": 0.284615,
+   "macro_f1": 0.283,
+   "balanced_assignment": 0.288462,
+   "params": [
+    {
+     "depth": 4,
+     "iterations": 300
+    },
+    {
+     "depth": 4,
+     "iterations": 300
+    },
+    {
+     "depth": 6,
+     "iterations": 300
+    },
+    {
+     "depth": 6,
+     "iterations": 300
+    },
+    {
+     "depth": 6,
+     "iterations": 300
+    },
+    {
+     "depth": 4,
+     "iterations": 300
+    },
+    {
+     "depth": 4,
+     "iterations": 300
+    },
+    {
+     "depth": 4,
+     "iterations": 300
+    },
+    {
+     "depth": 4,
+     "iterations": 300
+    },
+    {
+     "depth": 6,
+     "iterations": 300
+    },
+    {
+     "depth": 6,
+     "iterations": 300
+    },
+    {
+     "depth": 6,
+     "iterations": 300
+    },
+    {
+     "depth": 6,
+     "iterations": 300
+    }
+   ],
+   "seconds": 128.9
+  },
+  {
+   "feature_set": "A",
+   "scheme": "loso",
+   "model_key": "ensemble",
+   "model": "Soft-voting ensemble (5 models)",
+   "family": "ensemble",
+   "accuracy": 0.246154,
+   "macro_f1": 0.2461,
+   "balanced_assignment": 0.261538,
+   "params": [],
+   "seconds": 0
+  },
+  {
+   "feature_set": "A",
+   "scheme": "lco",
+   "model_key": "logreg_l2",
+   "model": "Logistic Regression (L2)",
+   "family": "linear",
+   "accuracy": 0.238462,
+   "macro_f1": 0.2369,
+   "balanced_assignment": 0.234615,
+   "params": [
+    {
+     "clf__C": 0.01
+    },
+    {
+     "clf__C": 0.01
+    },
+    {
+     "clf__C": 1
+    },
+    {
+     "clf__C": 0.01
+    },
+    {
+     "clf__C": 0.01
+    }
+   ],
+   "seconds": 1.1
+  },
+  {
+   "feature_set": "A",
+   "scheme": "lco",
+   "model_key": "logreg_l1",
+   "model": "Logistic Regression (L1)",
+   "family": "linear",
+   "accuracy": 0.230769,
+   "macro_f1": 0.2266,
+   "balanced_assignment": 0.211538,
+   "params": [
+    {
+     "clf__C": 0.2
+    },
+    {
+     "clf__C": 0.02
+    },
+    {
+     "clf__C": 0.05
+    },
+    {
+     "clf__C": 0.02
+    },
+    {
+     "clf__C": 0.02
+    }
+   ],
+   "seconds": 9.6
+  },
+  {
+   "feature_set": "A",
+   "scheme": "lco",
+   "model_key": "lda",
+   "model": "Shrinkage LDA",
+   "family": "linear",
+   "accuracy": 0.207692,
+   "macro_f1": 0.207,
+   "balanced_assignment": 0.223077,
+   "params": [
+    {},
+    {},
+    {},
+    {},
+    {}
+   ],
+   "seconds": 0.1
+  },
+  {
+   "feature_set": "A",
+   "scheme": "lco",
+   "model_key": "svm_rbf",
+   "model": "SVM (RBF)",
+   "family": "kernel",
+   "accuracy": 0.234615,
+   "macro_f1": 0.2335,
+   "balanced_assignment": 0.215385,
+   "params": [
+    {
+     "clf__C": 1,
+     "clf__gamma": 0.001
+    },
+    {
+     "clf__C": 10,
+     "clf__gamma": "scale"
+    },
+    {
+     "clf__C": 10,
+     "clf__gamma": 0.001
+    },
+    {
+     "clf__C": 10,
+     "clf__gamma": "scale"
+    },
+    {
+     "clf__C": 10,
+     "clf__gamma": "scale"
+    }
+   ],
+   "seconds": 1.0
+  },
+  {
+   "feature_set": "A",
+   "scheme": "lco",
+   "model_key": "svm_linear",
+   "model": "SVM (linear)",
+   "family": "kernel",
+   "accuracy": 0.25,
+   "macro_f1": 0.2305,
+   "balanced_assignment": 0.230769,
+   "params": [
+    {
+     "clf__C": 0.001
+    },
+    {
+     "clf__C": 0.0001
+    },
+    {
+     "clf__C": 0.0001
+    },
+    {
+     "clf__C": 0.001
+    },
+    {
+     "clf__C": 0.01
+    }
+   ],
+   "seconds": 0.5
+  },
+  {
+   "feature_set": "A",
+   "scheme": "lco",
+   "model_key": "knn",
+   "model": "k-NN",
+   "family": "instance",
+   "accuracy": 0.230769,
+   "macro_f1": 0.2305,
+   "balanced_assignment": 0.242308,
+   "params": [
+    {
+     "clf__n_neighbors": 5
+    },
+    {
+     "clf__n_neighbors": 5
+    },
+    {
+     "clf__n_neighbors": 5
+    },
+    {
+     "clf__n_neighbors": 15
+    },
+    {
+     "clf__n_neighbors": 5
+    }
+   ],
+   "seconds": 0.2
+  },
+  {
+   "feature_set": "A",
+   "scheme": "lco",
+   "model_key": "gnb",
+   "model": "Gaussian Naive Bayes",
+   "family": "probabilistic",
+   "accuracy": 0.238462,
+   "macro_f1": 0.236,
+   "balanced_assignment": 0.223077,
+   "params": [
+    {},
+    {},
+    {},
+    {},
+    {}
+   ],
+   "seconds": 0.1
+  },
+  {
+   "feature_set": "A",
+   "scheme": "lco",
+   "model_key": "pca_lr",
+   "model": "PCA + Logistic Regression",
+   "family": "pca",
+   "accuracy": 0.242308,
+   "macro_f1": 0.2415,
+   "balanced_assignment": 0.211538,
+   "params": [
+    {
+     "clf__C": 1,
+     "pca__n_components": 5
+    },
+    {
+     "clf__C": 1,
+     "pca__n_components": 20
+    },
+    {
+     "clf__C": 1,
+     "pca__n_components": 40
+    },
+    {
+     "clf__C": 0.01,
+     "pca__n_components": 40
+    },
+    {
+     "clf__C": 1,
+     "pca__n_components": 5
+    }
+   ],
+   "seconds": 2.4
+  },
+  {
+   "feature_set": "A",
+   "scheme": "lco",
+   "model_key": "pca_svm",
+   "model": "PCA + SVM (RBF)",
+   "family": "pca",
+   "accuracy": 0.25,
+   "macro_f1": 0.2456,
+   "balanced_assignment": 0.230769,
+   "params": [
+    {
+     "clf__C": 0.1,
+     "pca__n_components": 10
+    },
+    {
+     "clf__C": 1,
+     "pca__n_components": 10
+    },
+    {
+     "clf__C": 10,
+     "pca__n_components": 10
+    },
+    {
+     "clf__C": 1,
+     "pca__n_components": 20
+    },
+    {
+     "clf__C": 10,
+     "pca__n_components": 20
+    }
+   ],
+   "seconds": 1.9
+  },
+  {
+   "feature_set": "A",
+   "scheme": "lco",
+   "model_key": "anova_lr",
+   "model": "ANOVA top-k + Logistic Regression",
+   "family": "selection",
+   "accuracy": 0.269231,
+   "macro_f1": 0.2622,
+   "balanced_assignment": 0.276923,
+   "params": [
+    {
+     "clf__C": 1,
+     "sel__k": 10
+    },
+    {
+     "clf__C": 1,
+     "sel__k": 10
+    },
+    {
+     "clf__C": 1,
+     "sel__k": 5
+    },
+    {
+     "clf__C": 0.01,
+     "sel__k": 50
+    },
+    {
+     "clf__C": 0.01,
+     "sel__k": 5
+    }
+   ],
+   "seconds": 1.4
+  },
+  {
+   "feature_set": "A",
+   "scheme": "lco",
+   "model_key": "mlp",
+   "model": "Neural network (MLP)",
+   "family": "neural",
+   "accuracy": 0.246154,
+   "macro_f1": 0.2394,
+   "balanced_assignment": 0.257692,
+   "params": [
+    {
+     "clf__alpha": 0.01,
+     "clf__hidden_layer_sizes": [
+      32
+     ]
+    },
+    {
+     "clf__alpha": 0.01,
+     "clf__hidden_layer_sizes": [
+      128,
+      64
+     ]
+    },
+    {
+     "clf__alpha": 1.0,
+     "clf__hidden_layer_sizes": [
+      32
+     ]
+    },
+    {
+     "clf__alpha": 0.01,
+     "clf__hidden_layer_sizes": [
+      128,
+      64
+     ]
+    },
+    {
+     "clf__alpha": 0.01,
+     "clf__hidden_layer_sizes": [
+      128,
+      64
+     ]
+    }
+   ],
+   "seconds": 6.1
+  },
+  {
+   "feature_set": "A",
+   "scheme": "lco",
+   "model_key": "random_forest",
+   "model": "Random Forest",
+   "family": "trees",
+   "accuracy": 0.230769,
+   "macro_f1": 0.23,
+   "balanced_assignment": 0.238462,
+   "params": [
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 5
+    },
+    {
+     "min_samples_leaf": 1
+    }
+   ],
+   "seconds": 18.6
+  },
+  {
+   "feature_set": "A",
+   "scheme": "lco",
+   "model_key": "extra_trees",
+   "model": "Extra Trees",
+   "family": "trees",
+   "accuracy": 0.230769,
+   "macro_f1": 0.2261,
+   "balanced_assignment": 0.215385,
+   "params": [
+    {
+     "min_samples_leaf": 5
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 5
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 5
+    }
+   ],
+   "seconds": 13.2
+  },
+  {
+   "feature_set": "A",
+   "scheme": "lco",
+   "model_key": "adaboost",
+   "model": "AdaBoost",
+   "family": "boosting",
+   "accuracy": 0.292308,
+   "macro_f1": 0.2905,
+   "balanced_assignment": 0.261538,
+   "params": [
+    {
+     "learning_rate": 0.5,
+     "n_estimators": 200
+    },
+    {
+     "learning_rate": 0.5,
+     "n_estimators": 200
+    },
+    {
+     "learning_rate": 0.5,
+     "n_estimators": 200
+    },
+    {
+     "learning_rate": 0.5,
+     "n_estimators": 200
+    },
+    {
+     "learning_rate": 0.5,
+     "n_estimators": 200
+    }
+   ],
+   "seconds": 31.0
+  },
+  {
+   "feature_set": "A",
+   "scheme": "lco",
+   "model_key": "hist_gb",
+   "model": "Gradient Boosting (HistGB)",
+   "family": "boosting",
+   "accuracy": 0.280769,
+   "macro_f1": 0.2803,
+   "balanced_assignment": 0.276923,
+   "params": [
+    {
+     "max_depth": 3,
+     "max_iter": 150
+    },
+    {
+     "max_depth": 3,
+     "max_iter": 150
+    },
+    {
+     "max_depth": 2,
+     "max_iter": 150
+    },
+    {
+     "max_depth": 3,
+     "max_iter": 150
+    },
+    {
+     "max_depth": 2,
+     "max_iter": 150
+    }
+   ],
+   "seconds": 29.5
+  },
+  {
+   "feature_set": "A",
+   "scheme": "lco",
+   "model_key": "xgboost",
+   "model": "XGBoost",
+   "family": "boosting",
+   "accuracy": 0.25,
+   "macro_f1": 0.25,
+   "balanced_assignment": 0.257692,
+   "params": [
+    {
+     "est__max_depth": 4,
+     "est__n_estimators": 200
+    },
+    {
+     "est__max_depth": 4,
+     "est__n_estimators": 200
+    },
+    {
+     "est__max_depth": 4,
+     "est__n_estimators": 200
+    },
+    {
+     "est__max_depth": 4,
+     "est__n_estimators": 200
+    },
+    {
+     "est__max_depth": 2,
+     "est__n_estimators": 200
+    }
+   ],
+   "seconds": 14.5
+  },
+  {
+   "feature_set": "A",
+   "scheme": "lco",
+   "model_key": "lightgbm",
+   "model": "LightGBM",
+   "family": "boosting",
+   "accuracy": 0.253846,
+   "macro_f1": 0.254,
+   "balanced_assignment": 0.269231,
+   "params": [
+    {
+     "n_estimators": 200,
+     "num_leaves": 8
+    },
+    {
+     "n_estimators": 200,
+     "num_leaves": 8
+    },
+    {
+     "n_estimators": 200,
+     "num_leaves": 8
+    },
+    {
+     "n_estimators": 200,
+     "num_leaves": 8
+    },
+    {
+     "n_estimators": 200,
+     "num_leaves": 4
+    }
+   ],
+   "seconds": 15.3
+  },
+  {
+   "feature_set": "A",
+   "scheme": "lco",
+   "model_key": "catboost",
+   "model": "CatBoost",
+   "family": "boosting",
+   "accuracy": 0.211538,
+   "macro_f1": 0.211,
+   "balanced_assignment": 0.196154,
+   "params": [
+    {
+     "depth": 4,
+     "iterations": 300
+    },
+    {
+     "depth": 6,
+     "iterations": 300
+    },
+    {
+     "depth": 6,
+     "iterations": 300
+    },
+    {
+     "depth": 6,
+     "iterations": 300
+    },
+    {
+     "depth": 4,
+     "iterations": 300
+    }
+   ],
+   "seconds": 64.9
+  },
+  {
+   "feature_set": "A",
+   "scheme": "lco",
+   "model_key": "ensemble",
+   "model": "Soft-voting ensemble (5 models)",
+   "family": "ensemble",
+   "accuracy": 0.25,
+   "macro_f1": 0.2493,
+   "balanced_assignment": 0.234615,
+   "params": [],
+   "seconds": 0
+  },
+  {
+   "feature_set": "A",
+   "scheme": "skf",
+   "model_key": "logreg_l2",
+   "model": "Logistic Regression (L2)",
+   "family": "linear",
+   "accuracy": 0.238462,
+   "macro_f1": 0.2375,
+   "balanced_assignment": 0.234615,
+   "params": [
+    {
+     "clf__C": 1
+    },
+    {
+     "clf__C": 0.001
+    },
+    {
+     "clf__C": 0.001
+    },
+    {
+     "clf__C": 0.001
+    },
+    {
+     "clf__C": 1
+    },
+    {
+     "clf__C": 0.01
+    },
+    {
+     "clf__C": 0.001
+    },
+    {
+     "clf__C": 0.001
+    },
+    {
+     "clf__C": 0.1
+    },
+    {
+     "clf__C": 0.1
+    }
+   ],
+   "seconds": 1.6
+  },
+  {
+   "feature_set": "A",
+   "scheme": "skf",
+   "model_key": "logreg_l1",
+   "model": "Logistic Regression (L1)",
+   "family": "linear",
+   "accuracy": 0.242308,
+   "macro_f1": 0.2379,
+   "balanced_assignment": 0.230769,
+   "params": [
+    {
+     "clf__C": 0.02
+    },
+    {
+     "clf__C": 0.2
+    },
+    {
+     "clf__C": 0.02
+    },
+    {
+     "clf__C": 0.2
+    },
+    {
+     "clf__C": 0.02
+    },
+    {
+     "clf__C": 0.2
+    },
+    {
+     "clf__C": 0.2
+    },
+    {
+     "clf__C": 0.2
+    },
+    {
+     "clf__C": 0.05
+    },
+    {
+     "clf__C": 0.2
+    }
+   ],
+   "seconds": 19.7
+  },
+  {
+   "feature_set": "A",
+   "scheme": "skf",
+   "model_key": "lda",
+   "model": "Shrinkage LDA",
+   "family": "linear",
+   "accuracy": 0.242308,
+   "macro_f1": 0.2422,
+   "balanced_assignment": 0.25,
+   "params": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+   ],
+   "seconds": 0.2
+  },
+  {
+   "feature_set": "A",
+   "scheme": "skf",
+   "model_key": "svm_rbf",
+   "model": "SVM (RBF)",
+   "family": "kernel",
+   "accuracy": 0.207692,
+   "macro_f1": 0.2073,
+   "balanced_assignment": 0.230769,
+   "params": [
+    {
+     "clf__C": 10,
+     "clf__gamma": "scale"
+    },
+    {
+     "clf__C": 1,
+     "clf__gamma": "scale"
+    },
+    {
+     "clf__C": 0.1,
+     "clf__gamma": "scale"
+    },
+    {
+     "clf__C": 0.1,
+     "clf__gamma": 0.001
+    },
+    {
+     "clf__C": 0.1,
+     "clf__gamma": "scale"
+    },
+    {
+     "clf__C": 0.1,
+     "clf__gamma": 0.001
+    },
+    {
+     "clf__C": 0.1,
+     "clf__gamma": 0.001
+    },
+    {
+     "clf__C": 1,
+     "clf__gamma": 0.001
+    },
+    {
+     "clf__C": 0.1,
+     "clf__gamma": "scale"
+    },
+    {
+     "clf__C": 10,
+     "clf__gamma": "scale"
+    }
+   ],
+   "seconds": 1.6
+  },
+  {
+   "feature_set": "A",
+   "scheme": "skf",
+   "model_key": "svm_linear",
+   "model": "SVM (linear)",
+   "family": "kernel",
+   "accuracy": 0.230769,
+   "macro_f1": 0.2206,
+   "balanced_assignment": 0.226923,
+   "params": [
+    {
+     "clf__C": 0.0001
+    },
+    {
+     "clf__C": 0.0001
+    },
+    {
+     "clf__C": 0.001
+    },
+    {
+     "clf__C": 0.001
+    },
+    {
+     "clf__C": 0.01
+    },
+    {
+     "clf__C": 0.01
+    },
+    {
+     "clf__C": 0.001
+    },
+    {
+     "clf__C": 0.001
+    },
+    {
+     "clf__C": 0.01
+    },
+    {
+     "clf__C": 0.0001
+    }
+   ],
+   "seconds": 0.6
+  },
+  {
+   "feature_set": "A",
+   "scheme": "skf",
+   "model_key": "knn",
+   "model": "k-NN",
+   "family": "instance",
+   "accuracy": 0.223077,
+   "macro_f1": 0.2171,
+   "balanced_assignment": 0.226923,
+   "params": [
+    {
+     "clf__n_neighbors": 5
+    },
+    {
+     "clf__n_neighbors": 31
+    },
+    {
+     "clf__n_neighbors": 31
+    },
+    {
+     "clf__n_neighbors": 31
+    },
+    {
+     "clf__n_neighbors": 5
+    },
+    {
+     "clf__n_neighbors": 31
+    },
+    {
+     "clf__n_neighbors": 5
+    },
+    {
+     "clf__n_neighbors": 31
+    },
+    {
+     "clf__n_neighbors": 15
+    },
+    {
+     "clf__n_neighbors": 31
+    }
+   ],
+   "seconds": 0.3
+  },
+  {
+   "feature_set": "A",
+   "scheme": "skf",
+   "model_key": "gnb",
+   "model": "Gaussian Naive Bayes",
+   "family": "probabilistic",
+   "accuracy": 0.25,
+   "macro_f1": 0.2488,
+   "balanced_assignment": 0.269231,
+   "params": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+   ],
+   "seconds": 0.1
+  },
+  {
+   "feature_set": "A",
+   "scheme": "skf",
+   "model_key": "pca_lr",
+   "model": "PCA + Logistic Regression",
+   "family": "pca",
+   "accuracy": 0.242308,
+   "macro_f1": 0.2397,
+   "balanced_assignment": 0.234615,
+   "params": [
+    {
+     "clf__C": 1,
+     "pca__n_components": 40
+    },
+    {
+     "clf__C": 0.01,
+     "pca__n_components": 10
+    },
+    {
+     "clf__C": 1,
+     "pca__n_components": 5
+    },
+    {
+     "clf__C": 0.01,
+     "pca__n_components": 5
+    },
+    {
+     "clf__C": 0.01,
+     "pca__n_components": 5
+    },
+    {
+     "clf__C": 0.01,
+     "pca__n_components": 10
+    },
+    {
+     "clf__C": 0.01,
+     "pca__n_components": 20
+    },
+    {
+     "clf__C": 1,
+     "pca__n_components": 5
+    },
+    {
+     "clf__C": 1,
+     "pca__n_components": 5
+    },
+    {
+     "clf__C": 1,
+     "pca__n_components": 10
+    }
+   ],
+   "seconds": 3.4
+  },
+  {
+   "feature_set": "A",
+   "scheme": "skf",
+   "model_key": "pca_svm",
+   "model": "PCA + SVM (RBF)",
+   "family": "pca",
+   "accuracy": 0.192308,
+   "macro_f1": 0.1867,
+   "balanced_assignment": 0.211538,
+   "params": [
+    {
+     "clf__C": 10,
+     "pca__n_components": 10
+    },
+    {
+     "clf__C": 1,
+     "pca__n_components": 20
+    },
+    {
+     "clf__C": 0.1,
+     "pca__n_components": 10
+    },
+    {
+     "clf__C": 0.1,
+     "pca__n_components": 10
+    },
+    {
+     "clf__C": 0.1,
+     "pca__n_components": 20
+    },
+    {
+     "clf__C": 0.1,
+     "pca__n_components": 10
+    },
+    {
+     "clf__C": 0.1,
+     "pca__n_components": 5
+    },
+    {
+     "clf__C": 0.1,
+     "pca__n_components": 20
+    },
+    {
+     "clf__C": 0.1,
+     "pca__n_components": 5
+    },
+    {
+     "clf__C": 0.1,
+     "pca__n_components": 5
+    }
+   ],
+   "seconds": 2.5
+  },
+  {
+   "feature_set": "A",
+   "scheme": "skf",
+   "model_key": "anova_lr",
+   "model": "ANOVA top-k + Logistic Regression",
+   "family": "selection",
+   "accuracy": 0.246154,
+   "macro_f1": 0.2422,
+   "balanced_assignment": 0.246154,
+   "params": [
+    {
+     "clf__C": 0.01,
+     "sel__k": 10
+    },
+    {
+     "clf__C": 0.01,
+     "sel__k": 10
+    },
+    {
+     "clf__C": 0.01,
+     "sel__k": 10
+    },
+    {
+     "clf__C": 0.01,
+     "sel__k": 10
+    },
+    {
+     "clf__C": 0.01,
+     "sel__k": 50
+    },
+    {
+     "clf__C": 1,
+     "sel__k": 5
+    },
+    {
+     "clf__C": 0.01,
+     "sel__k": 10
+    },
+    {
+     "clf__C": 1,
+     "sel__k": 10
+    },
+    {
+     "clf__C": 1,
+     "sel__k": 5
+    },
+    {
+     "clf__C": 0.01,
+     "sel__k": 25
+    }
+   ],
+   "seconds": 2.0
+  },
+  {
+   "feature_set": "A",
+   "scheme": "skf",
+   "model_key": "mlp",
+   "model": "Neural network (MLP)",
+   "family": "neural",
+   "accuracy": 0.288462,
+   "macro_f1": 0.2834,
+   "balanced_assignment": 0.265385,
+   "params": [
+    {
+     "clf__alpha": 1.0,
+     "clf__hidden_layer_sizes": [
+      128,
+      64
+     ]
+    },
+    {
+     "clf__alpha": 1.0,
+     "clf__hidden_layer_sizes": [
+      32
+     ]
+    },
+    {
+     "clf__alpha": 0.01,
+     "clf__hidden_layer_sizes": [
+      128,
+      64
+     ]
+    },
+    {
+     "clf__alpha": 1.0,
+     "clf__hidden_layer_sizes": [
+      128,
+      64
+     ]
+    },
+    {
+     "clf__alpha": 1.0,
+     "clf__hidden_layer_sizes": [
+      128,
+      64
+     ]
+    },
+    {
+     "clf__alpha": 1.0,
+     "clf__hidden_layer_sizes": [
+      128,
+      64
+     ]
+    },
+    {
+     "clf__alpha": 1.0,
+     "clf__hidden_layer_sizes": [
+      128,
+      64
+     ]
+    },
+    {
+     "clf__alpha": 0.01,
+     "clf__hidden_layer_sizes": [
+      128,
+      64
+     ]
+    },
+    {
+     "clf__alpha": 0.01,
+     "clf__hidden_layer_sizes": [
+      32
+     ]
+    },
+    {
+     "clf__alpha": 0.01,
+     "clf__hidden_layer_sizes": [
+      128,
+      64
+     ]
+    }
+   ],
+   "seconds": 8.1
+  },
+  {
+   "feature_set": "A",
+   "scheme": "skf",
+   "model_key": "random_forest",
+   "model": "Random Forest",
+   "family": "trees",
+   "accuracy": 0.265385,
+   "macro_f1": 0.2644,
+   "balanced_assignment": 0.257692,
+   "params": [
+    {
+     "min_samples_leaf": 5
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 5
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 5
+    },
+    {
+     "min_samples_leaf": 5
+    }
+   ],
+   "seconds": 25.2
+  },
+  {
+   "feature_set": "A",
+   "scheme": "skf",
+   "model_key": "extra_trees",
+   "model": "Extra Trees",
+   "family": "trees",
+   "accuracy": 0.273077,
+   "macro_f1": 0.2729,
+   "balanced_assignment": 0.265385,
+   "params": [
+    {
+     "min_samples_leaf": 5
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 5
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 5
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 1
+    }
+   ],
+   "seconds": 18.2
+  },
+  {
+   "feature_set": "A",
+   "scheme": "skf",
+   "model_key": "adaboost",
+   "model": "AdaBoost",
+   "family": "boosting",
+   "accuracy": 0.303846,
+   "macro_f1": 0.3053,
+   "balanced_assignment": 0.284615,
+   "params": [
+    {
+     "learning_rate": 0.5,
+     "n_estimators": 200
+    },
+    {
+     "learning_rate": 0.5,
+     "n_estimators": 200
+    },
+    {
+     "learning_rate": 0.5,
+     "n_estimators": 200
+    },
+    {
+     "learning_rate": 0.5,
+     "n_estimators": 200
+    },
+    {
+     "learning_rate": 0.5,
+     "n_estimators": 200
+    },
+    {
+     "learning_rate": 0.5,
+     "n_estimators": 200
+    },
+    {
+     "learning_rate": 0.5,
+     "n_estimators": 200
+    },
+    {
+     "learning_rate": 0.5,
+     "n_estimators": 200
+    },
+    {
+     "learning_rate": 0.1,
+     "n_estimators": 200
+    },
+    {
+     "learning_rate": 0.5,
+     "n_estimators": 200
+    }
+   ],
+   "seconds": 42.0
+  },
+  {
+   "feature_set": "A",
+   "scheme": "skf",
+   "model_key": "hist_gb",
+   "model": "Gradient Boosting (HistGB)",
+   "family": "boosting",
+   "accuracy": 0.288462,
+   "macro_f1": 0.2884,
+   "balanced_assignment": 0.315385,
+   "params": [
+    {
+     "max_depth": 3,
+     "max_iter": 150
+    },
+    {
+     "max_depth": 3,
+     "max_iter": 150
+    },
+    {
+     "max_depth": 2,
+     "max_iter": 150
+    },
+    {
+     "max_depth": 3,
+     "max_iter": 150
+    },
+    {
+     "max_depth": 3,
+     "max_iter": 150
+    },
+    {
+     "max_depth": 2,
+     "max_iter": 150
+    },
+    {
+     "max_depth": 3,
+     "max_iter": 150
+    },
+    {
+     "max_depth": 2,
+     "max_iter": 150
+    },
+    {
+     "max_depth": 2,
+     "max_iter": 150
+    },
+    {
+     "max_depth": 3,
+     "max_iter": 150
+    }
+   ],
+   "seconds": 41.2
+  },
+  {
+   "feature_set": "A",
+   "scheme": "skf",
+   "model_key": "xgboost",
+   "model": "XGBoost",
+   "family": "boosting",
+   "accuracy": 0.284615,
+   "macro_f1": 0.286,
+   "balanced_assignment": 0.288462,
+   "params": [
+    {
+     "est__max_depth": 2,
+     "est__n_estimators": 200
+    },
+    {
+     "est__max_depth": 4,
+     "est__n_estimators": 200
+    },
+    {
+     "est__max_depth": 4,
+     "est__n_estimators": 200
+    },
+    {
+     "est__max_depth": 4,
+     "est__n_estimators": 200
+    },
+    {
+     "est__max_depth": 2,
+     "est__n_estimators": 200
+    },
+    {
+     "est__max_depth": 4,
+     "est__n_estimators": 200
+    },
+    {
+     "est__max_depth": 2,
+     "est__n_estimators": 200
+    },
+    {
+     "est__max_depth": 4,
+     "est__n_estimators": 200
+    },
+    {
+     "est__max_depth": 4,
+     "est__n_estimators": 200
+    },
+    {
+     "est__max_depth": 4,
+     "est__n_estimators": 200
+    }
+   ],
+   "seconds": 20.6
+  },
+  {
+   "feature_set": "A",
+   "scheme": "skf",
+   "model_key": "lightgbm",
+   "model": "LightGBM",
+   "family": "boosting",
+   "accuracy": 0.273077,
+   "macro_f1": 0.2736,
+   "balanced_assignment": 0.280769,
+   "params": [
+    {
+     "n_estimators": 200,
+     "num_leaves": 4
+    },
+    {
+     "n_estimators": 200,
+     "num_leaves": 4
+    },
+    {
+     "n_estimators": 200,
+     "num_leaves": 8
+    },
+    {
+     "n_estimators": 200,
+     "num_leaves": 4
+    },
+    {
+     "n_estimators": 200,
+     "num_leaves": 4
+    },
+    {
+     "n_estimators": 200,
+     "num_leaves": 8
+    },
+    {
+     "n_estimators": 200,
+     "num_leaves": 8
+    },
+    {
+     "n_estimators": 200,
+     "num_leaves": 4
+    },
+    {
+     "n_estimators": 200,
+     "num_leaves": 4
+    },
+    {
+     "n_estimators": 200,
+     "num_leaves": 8
+    }
+   ],
+   "seconds": 20.8
+  },
+  {
+   "feature_set": "A",
+   "scheme": "skf",
+   "model_key": "catboost",
+   "model": "CatBoost",
+   "family": "boosting",
+   "accuracy": 0.265385,
+   "macro_f1": 0.2645,
+   "balanced_assignment": 0.273077,
+   "params": [
+    {
+     "depth": 6,
+     "iterations": 300
+    },
+    {
+     "depth": 4,
+     "iterations": 300
+    },
+    {
+     "depth": 6,
+     "iterations": 300
+    },
+    {
+     "depth": 6,
+     "iterations": 300
+    },
+    {
+     "depth": 4,
+     "iterations": 300
+    },
+    {
+     "depth": 4,
+     "iterations": 300
+    },
+    {
+     "depth": 6,
+     "iterations": 300
+    },
+    {
+     "depth": 6,
+     "iterations": 300
+    },
+    {
+     "depth": 6,
+     "iterations": 300
+    },
+    {
+     "depth": 4,
+     "iterations": 300
+    }
+   ],
+   "seconds": 80.3
+  },
+  {
+   "feature_set": "A",
+   "scheme": "skf",
+   "model_key": "ensemble",
+   "model": "Soft-voting ensemble (5 models)",
+   "family": "ensemble",
+   "accuracy": 0.215385,
+   "macro_f1": 0.2129,
+   "balanced_assignment": 0.230769,
+   "params": [],
+   "seconds": 0
+  },
+  {
+   "feature_set": "B",
+   "scheme": "loso",
+   "model_key": "logreg_l2",
+   "model": "Logistic Regression (L2)",
+   "family": "linear",
+   "accuracy": 0.273077,
+   "macro_f1": 0.2705,
+   "balanced_assignment": 0.223077,
+   "params": [
+    {
+     "clf__C": 0.001
+    },
+    {
+     "clf__C": 0.01
+    },
+    {
+     "clf__C": 0.001
+    },
+    {
+     "clf__C": 0.1
+    },
+    {
+     "clf__C": 0.1
+    },
+    {
+     "clf__C": 0.001
+    },
+    {
+     "clf__C": 0.1
+    },
+    {
+     "clf__C": 0.001
+    },
+    {
+     "clf__C": 0.01
+    },
+    {
+     "clf__C": 0.01
+    },
+    {
+     "clf__C": 0.01
+    },
+    {
+     "clf__C": 0.01
+    },
+    {
+     "clf__C": 0.1
+    }
+   ],
+   "seconds": 2.0
+  },
+  {
+   "feature_set": "B",
+   "scheme": "loso",
+   "model_key": "logreg_l1",
+   "model": "Logistic Regression (L1)",
+   "family": "linear",
+   "accuracy": 0.246154,
+   "macro_f1": 0.2431,
+   "balanced_assignment": 0.261538,
+   "params": [
+    {
+     "clf__C": 0.2
+    },
+    {
+     "clf__C": 0.2
+    },
+    {
+     "clf__C": 0.2
+    },
+    {
+     "clf__C": 0.2
+    },
+    {
+     "clf__C": 0.2
+    },
+    {
+     "clf__C": 0.2
+    },
+    {
+     "clf__C": 0.2
+    },
+    {
+     "clf__C": 0.05
+    },
+    {
+     "clf__C": 0.02
+    },
+    {
+     "clf__C": 0.2
+    },
+    {
+     "clf__C": 0.2
+    },
+    {
+     "clf__C": 0.2
+    },
+    {
+     "clf__C": 0.2
+    }
+   ],
+   "seconds": 2.4
+  },
+  {
+   "feature_set": "B",
+   "scheme": "loso",
+   "model_key": "lda",
+   "model": "Shrinkage LDA",
+   "family": "linear",
+   "accuracy": 0.284615,
+   "macro_f1": 0.2829,
+   "balanced_assignment": 0.230769,
+   "params": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+   ],
+   "seconds": 0.1
+  },
+  {
+   "feature_set": "B",
+   "scheme": "loso",
+   "model_key": "svm_rbf",
+   "model": "SVM (RBF)",
+   "family": "kernel",
+   "accuracy": 0.346154,
+   "macro_f1": 0.3447,
+   "balanced_assignment": 0.342308,
+   "params": [
+    {
+     "clf__C": 1,
+     "clf__gamma": "scale"
+    },
+    {
+     "clf__C": 1,
+     "clf__gamma": "scale"
+    },
+    {
+     "clf__C": 1,
+     "clf__gamma": "scale"
+    },
+    {
+     "clf__C": 0.1,
+     "clf__gamma": "scale"
+    },
+    {
+     "clf__C": 0.1,
+     "clf__gamma": "scale"
+    },
+    {
+     "clf__C": 1,
+     "clf__gamma": "scale"
+    },
+    {
+     "clf__C": 0.1,
+     "clf__gamma": "scale"
+    },
+    {
+     "clf__C": 1,
+     "clf__gamma": "scale"
+    },
+    {
+     "clf__C": 1,
+     "clf__gamma": "scale"
+    },
+    {
+     "clf__C": 1,
+     "clf__gamma": "scale"
+    },
+    {
+     "clf__C": 1,
+     "clf__gamma": "scale"
+    },
+    {
+     "clf__C": 1,
+     "clf__gamma": "scale"
+    },
+    {
+     "clf__C": 1,
+     "clf__gamma": "scale"
+    }
+   ],
+   "seconds": 1.8
+  },
+  {
+   "feature_set": "B",
+   "scheme": "loso",
+   "model_key": "svm_linear",
+   "model": "SVM (linear)",
+   "family": "kernel",
+   "accuracy": 0.276923,
+   "macro_f1": 0.2763,
+   "balanced_assignment": 0.284615,
+   "params": [
+    {
+     "clf__C": 0.0001
+    },
+    {
+     "clf__C": 0.01
+    },
+    {
+     "clf__C": 0.0001
+    },
+    {
+     "clf__C": 0.01
+    },
+    {
+     "clf__C": 0.01
+    },
+    {
+     "clf__C": 0.01
+    },
+    {
+     "clf__C": 0.01
+    },
+    {
+     "clf__C": 0.01
+    },
+    {
+     "clf__C": 0.01
+    },
+    {
+     "clf__C": 0.0001
+    },
+    {
+     "clf__C": 0.01
+    },
+    {
+     "clf__C": 0.01
+    },
+    {
+     "clf__C": 0.01
+    }
+   ],
+   "seconds": 0.8
+  },
+  {
+   "feature_set": "B",
+   "scheme": "loso",
+   "model_key": "knn",
+   "model": "k-NN",
+   "family": "instance",
+   "accuracy": 0.288462,
+   "macro_f1": 0.2695,
+   "balanced_assignment": 0.315385,
+   "params": [
+    {
+     "clf__n_neighbors": 31
+    },
+    {
+     "clf__n_neighbors": 5
+    },
+    {
+     "clf__n_neighbors": 5
+    },
+    {
+     "clf__n_neighbors": 5
+    },
+    {
+     "clf__n_neighbors": 15
+    },
+    {
+     "clf__n_neighbors": 15
+    },
+    {
+     "clf__n_neighbors": 15
+    },
+    {
+     "clf__n_neighbors": 15
+    },
+    {
+     "clf__n_neighbors": 15
+    },
+    {
+     "clf__n_neighbors": 5
+    },
+    {
+     "clf__n_neighbors": 31
+    },
+    {
+     "clf__n_neighbors": 15
+    },
+    {
+     "clf__n_neighbors": 31
+    }
+   ],
+   "seconds": 0.5
+  },
+  {
+   "feature_set": "B",
+   "scheme": "loso",
+   "model_key": "gnb",
+   "model": "Gaussian Naive Bayes",
+   "family": "probabilistic",
+   "accuracy": 0.280769,
+   "macro_f1": 0.2805,
+   "balanced_assignment": 0.307692,
+   "params": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+   ],
+   "seconds": 0.1
+  },
+  {
+   "feature_set": "B",
+   "scheme": "loso",
+   "model_key": "pca_lr",
+   "model": "PCA + Logistic Regression",
+   "family": "pca",
+   "accuracy": 0.269231,
+   "macro_f1": 0.2699,
+   "balanced_assignment": 0.284615,
+   "params": [
+    {
+     "clf__C": 1,
+     "pca__n_components": 10
+    },
+    {
+     "clf__C": 1,
+     "pca__n_components": 20
+    },
+    {
+     "clf__C": 0.01,
+     "pca__n_components": 10
+    },
+    {
+     "clf__C": 0.01,
+     "pca__n_components": 10
+    },
+    {
+     "clf__C": 0.01,
+     "pca__n_components": 5
+    },
+    {
+     "clf__C": 1,
+     "pca__n_components": 20
+    },
+    {
+     "clf__C": 0.01,
+     "pca__n_components": 5
+    },
+    {
+     "clf__C": 1,
+     "pca__n_components": 20
+    },
+    {
+     "clf__C": 0.01,
+     "pca__n_components": 10
+    },
+    {
+     "clf__C": 0.01,
+     "pca__n_components": 10
+    },
+    {
+     "clf__C": 1,
+     "pca__n_components": 20
+    },
+    {
+     "clf__C": 0.01,
+     "pca__n_components": 10
+    },
+    {
+     "clf__C": 1,
+     "pca__n_components": 10
+    }
+   ],
+   "seconds": 4.8
+  },
+  {
+   "feature_set": "B",
+   "scheme": "loso",
+   "model_key": "pca_svm",
+   "model": "PCA + SVM (RBF)",
+   "family": "pca",
+   "accuracy": 0.330769,
+   "macro_f1": 0.3169,
+   "balanced_assignment": 0.3,
+   "params": [
+    {
+     "clf__C": 1,
+     "pca__n_components": 5
+    },
+    {
+     "clf__C": 1,
+     "pca__n_components": 5
+    },
+    {
+     "clf__C": 1,
+     "pca__n_components": 10
+    },
+    {
+     "clf__C": 1,
+     "pca__n_components": 10
+    },
+    {
+     "clf__C": 1,
+     "pca__n_components": 10
+    },
+    {
+     "clf__C": 1,
+     "pca__n_components": 5
+    },
+    {
+     "clf__C": 1,
+     "pca__n_components": 5
+    },
+    {
+     "clf__C": 1,
+     "pca__n_components": 10
+    },
+    {
+     "clf__C": 1,
+     "pca__n_components": 20
+    },
+    {
+     "clf__C": 1,
+     "pca__n_components": 10
+    },
+    {
+     "clf__C": 1,
+     "pca__n_components": 10
+    },
+    {
+     "clf__C": 1,
+     "pca__n_components": 5
+    },
+    {
+     "clf__C": 1,
+     "pca__n_components": 10
+    }
+   ],
+   "seconds": 5.7
+  },
+  {
+   "feature_set": "B",
+   "scheme": "loso",
+   "model_key": "anova_lr",
+   "model": "ANOVA top-k + Logistic Regression",
+   "family": "selection",
+   "accuracy": 0.284615,
+   "macro_f1": 0.2794,
+   "balanced_assignment": 0.280769,
+   "params": [
+    {
+     "clf__C": 0.01,
+     "sel__k": 25
+    },
+    {
+     "clf__C": 0.01,
+     "sel__k": 25
+    },
+    {
+     "clf__C": 0.01,
+     "sel__k": 10
+    },
+    {
+     "clf__C": 0.01,
+     "sel__k": 10
+    },
+    {
+     "clf__C": 0.01,
+     "sel__k": 10
+    },
+    {
+     "clf__C": 0.01,
+     "sel__k": 5
+    },
+    {
+     "clf__C": 0.01,
+     "sel__k": 10
+    },
+    {
+     "clf__C": 0.01,
+     "sel__k": 10
+    },
+    {
+     "clf__C": 1,
+     "sel__k": 5
+    },
+    {
+     "clf__C": 1,
+     "sel__k": 10
+    },
+    {
+     "clf__C": 1,
+     "sel__k": 25
+    },
+    {
+     "clf__C": 1,
+     "sel__k": 10
+    },
+    {
+     "clf__C": 1,
+     "sel__k": 5
+    }
+   ],
+   "seconds": 6.2
+  },
+  {
+   "feature_set": "B",
+   "scheme": "loso",
+   "model_key": "mlp",
+   "model": "Neural network (MLP)",
+   "family": "neural",
+   "accuracy": 0.242308,
+   "macro_f1": 0.2414,
+   "balanced_assignment": 0.230769,
+   "params": [
+    {
+     "clf__alpha": 0.01,
+     "clf__hidden_layer_sizes": [
+      32
+     ]
+    },
+    {
+     "clf__alpha": 0.01,
+     "clf__hidden_layer_sizes": [
+      32
+     ]
+    },
+    {
+     "clf__alpha": 0.01,
+     "clf__hidden_layer_sizes": [
+      32
+     ]
+    },
+    {
+     "clf__alpha": 1.0,
+     "clf__hidden_layer_sizes": [
+      32
+     ]
+    },
+    {
+     "clf__alpha": 1.0,
+     "clf__hidden_layer_sizes": [
+      32
+     ]
+    },
+    {
+     "clf__alpha": 1.0,
+     "clf__hidden_layer_sizes": [
+      32
+     ]
+    },
+    {
+     "clf__alpha": 0.01,
+     "clf__hidden_layer_sizes": [
+      32
+     ]
+    },
+    {
+     "clf__alpha": 0.01,
+     "clf__hidden_layer_sizes": [
+      32
+     ]
+    },
+    {
+     "clf__alpha": 0.01,
+     "clf__hidden_layer_sizes": [
+      32
+     ]
+    },
+    {
+     "clf__alpha": 0.01,
+     "clf__hidden_layer_sizes": [
+      32
+     ]
+    },
+    {
+     "clf__alpha": 1.0,
+     "clf__hidden_layer_sizes": [
+      32
+     ]
+    },
+    {
+     "clf__alpha": 0.01,
+     "clf__hidden_layer_sizes": [
+      32
+     ]
+    },
+    {
+     "clf__alpha": 0.01,
+     "clf__hidden_layer_sizes": [
+      32
+     ]
+    }
+   ],
+   "seconds": 11.1
+  },
+  {
+   "feature_set": "B",
+   "scheme": "loso",
+   "model_key": "random_forest",
+   "model": "Random Forest",
+   "family": "trees",
+   "accuracy": 0.3,
+   "macro_f1": 0.2975,
+   "balanced_assignment": 0.319231,
+   "params": [
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 5
+    },
+    {
+     "min_samples_leaf": 5
+    },
+    {
+     "min_samples_leaf": 5
+    },
+    {
+     "min_samples_leaf": 5
+    },
+    {
+     "min_samples_leaf": 5
+    },
+    {
+     "min_samples_leaf": 5
+    },
+    {
+     "min_samples_leaf": 5
+    },
+    {
+     "min_samples_leaf": 1
+    }
+   ],
+   "seconds": 41.2
+  },
+  {
+   "feature_set": "B",
+   "scheme": "loso",
+   "model_key": "extra_trees",
+   "model": "Extra Trees",
+   "family": "trees",
+   "accuracy": 0.334615,
+   "macro_f1": 0.3313,
+   "balanced_assignment": 0.342308,
+   "params": [
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 5
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 5
+    },
+    {
+     "min_samples_leaf": 5
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 1
+    }
+   ],
+   "seconds": 33.9
+  },
+  {
+   "feature_set": "B",
+   "scheme": "loso",
+   "model_key": "adaboost",
+   "model": "AdaBoost",
+   "family": "boosting",
+   "accuracy": 0.276923,
+   "macro_f1": 0.2702,
+   "balanced_assignment": 0.292308,
+   "params": [
+    {
+     "learning_rate": 0.1,
+     "n_estimators": 200
+    },
+    {
+     "learning_rate": 0.1,
+     "n_estimators": 200
+    },
+    {
+     "learning_rate": 0.5,
+     "n_estimators": 200
+    },
+    {
+     "learning_rate": 0.1,
+     "n_estimators": 200
+    },
+    {
+     "learning_rate": 0.1,
+     "n_estimators": 200
+    },
+    {
+     "learning_rate": 0.5,
+     "n_estimators": 200
+    },
+    {
+     "learning_rate": 0.1,
+     "n_estimators": 200
+    },
+    {
+     "learning_rate": 0.1,
+     "n_estimators": 200
+    },
+    {
+     "learning_rate": 0.1,
+     "n_estimators": 200
+    },
+    {
+     "learning_rate": 0.5,
+     "n_estimators": 200
+    },
+    {
+     "learning_rate": 0.5,
+     "n_estimators": 200
+    },
+    {
+     "learning_rate": 0.1,
+     "n_estimators": 200
+    },
+    {
+     "learning_rate": 0.1,
+     "n_estimators": 200
+    }
+   ],
+   "seconds": 43.9
+  },
+  {
+   "feature_set": "B",
+   "scheme": "loso",
+   "model_key": "hist_gb",
+   "model": "Gradient Boosting (HistGB)",
+   "family": "boosting",
+   "accuracy": 0.276923,
+   "macro_f1": 0.2724,
+   "balanced_assignment": 0.246154,
+   "params": [
+    {
+     "max_depth": 3,
+     "max_iter": 150
+    },
+    {
+     "max_depth": 3,
+     "max_iter": 150
+    },
+    {
+     "max_depth": 3,
+     "max_iter": 150
+    },
+    {
+     "max_depth": 2,
+     "max_iter": 150
+    },
+    {
+     "max_depth": 2,
+     "max_iter": 150
+    },
+    {
+     "max_depth": 3,
+     "max_iter": 150
+    },
+    {
+     "max_depth": 2,
+     "max_iter": 150
+    },
+    {
+     "max_depth": 3,
+     "max_iter": 150
+    },
+    {
+     "max_depth": 2,
+     "max_iter": 150
+    },
+    {
+     "max_depth": 2,
+     "max_iter": 150
+    },
+    {
+     "max_depth": 2,
+     "max_iter": 150
+    },
+    {
+     "max_depth": 3,
+     "max_iter": 150
+    },
+    {
+     "max_depth": 3,
+     "max_iter": 150
+    }
+   ],
+   "seconds": 37.7
+  },
+  {
+   "feature_set": "B",
+   "scheme": "loso",
+   "model_key": "xgboost",
+   "model": "XGBoost",
+   "family": "boosting",
+   "accuracy": 0.280769,
+   "macro_f1": 0.2779,
+   "balanced_assignment": 0.315385,
+   "params": [
+    {
+     "est__max_depth": 4,
+     "est__n_estimators": 200
+    },
+    {
+     "est__max_depth": 4,
+     "est__n_estimators": 200
+    },
+    {
+     "est__max_depth": 4,
+     "est__n_estimators": 200
+    },
+    {
+     "est__max_depth": 2,
+     "est__n_estimators": 200
+    },
+    {
+     "est__max_depth": 2,
+     "est__n_estimators": 200
+    },
+    {
+     "est__max_depth": 4,
+     "est__n_estimators": 200
+    },
+    {
+     "est__max_depth": 2,
+     "est__n_estimators": 200
+    },
+    {
+     "est__max_depth": 2,
+     "est__n_estimators": 200
+    },
+    {
+     "est__max_depth": 2,
+     "est__n_estimators": 200
+    },
+    {
+     "est__max_depth": 4,
+     "est__n_estimators": 200
+    },
+    {
+     "est__max_depth": 2,
+     "est__n_estimators": 200
+    },
+    {
+     "est__max_depth": 4,
+     "est__n_estimators": 200
+    },
+    {
+     "est__max_depth": 2,
+     "est__n_estimators": 200
+    }
+   ],
+   "seconds": 19.0
+  },
+  {
+   "feature_set": "B",
+   "scheme": "loso",
+   "model_key": "lightgbm",
+   "model": "LightGBM",
+   "family": "boosting",
+   "accuracy": 0.284615,
+   "macro_f1": 0.2814,
+   "balanced_assignment": 0.273077,
+   "params": [
+    {
+     "n_estimators": 200,
+     "num_leaves": 8
+    },
+    {
+     "n_estimators": 200,
+     "num_leaves": 8
+    },
+    {
+     "n_estimators": 200,
+     "num_leaves": 8
+    },
+    {
+     "n_estimators": 200,
+     "num_leaves": 4
+    },
+    {
+     "n_estimators": 200,
+     "num_leaves": 4
+    },
+    {
+     "n_estimators": 200,
+     "num_leaves": 8
+    },
+    {
+     "n_estimators": 200,
+     "num_leaves": 8
+    },
+    {
+     "n_estimators": 200,
+     "num_leaves": 8
+    },
+    {
+     "n_estimators": 200,
+     "num_leaves": 8
+    },
+    {
+     "n_estimators": 200,
+     "num_leaves": 8
+    },
+    {
+     "n_estimators": 200,
+     "num_leaves": 8
+    },
+    {
+     "n_estimators": 200,
+     "num_leaves": 8
+    },
+    {
+     "n_estimators": 200,
+     "num_leaves": 4
+    }
+   ],
+   "seconds": 13.1
+  },
+  {
+   "feature_set": "B",
+   "scheme": "loso",
+   "model_key": "catboost",
+   "model": "CatBoost",
+   "family": "boosting",
+   "accuracy": 0.323077,
+   "macro_f1": 0.324,
+   "balanced_assignment": 0.330769,
+   "params": [
+    {
+     "depth": 4,
+     "iterations": 300
+    },
+    {
+     "depth": 6,
+     "iterations": 300
+    },
+    {
+     "depth": 6,
+     "iterations": 300
+    },
+    {
+     "depth": 6,
+     "iterations": 300
+    },
+    {
+     "depth": 6,
+     "iterations": 300
+    },
+    {
+     "depth": 6,
+     "iterations": 300
+    },
+    {
+     "depth": 6,
+     "iterations": 300
+    },
+    {
+     "depth": 6,
+     "iterations": 300
+    },
+    {
+     "depth": 6,
+     "iterations": 300
+    },
+    {
+     "depth": 4,
+     "iterations": 300
+    },
+    {
+     "depth": 4,
+     "iterations": 300
+    },
+    {
+     "depth": 4,
+     "iterations": 300
+    },
+    {
+     "depth": 6,
+     "iterations": 300
+    }
+   ],
+   "seconds": 39.6
+  },
+  {
+   "feature_set": "B",
+   "scheme": "loso",
+   "model_key": "ensemble",
+   "model": "Soft-voting ensemble (5 models)",
+   "family": "ensemble",
+   "accuracy": 0.353846,
+   "macro_f1": 0.3515,
+   "balanced_assignment": 0.35,
+   "params": [],
+   "seconds": 0
+  },
+  {
+   "feature_set": "B",
+   "scheme": "lco",
+   "model_key": "logreg_l2",
+   "model": "Logistic Regression (L2)",
+   "family": "linear",
+   "accuracy": 0.246154,
+   "macro_f1": 0.2457,
+   "balanced_assignment": 0.238462,
+   "params": [
+    {
+     "clf__C": 1
+    },
+    {
+     "clf__C": 1
+    },
+    {
+     "clf__C": 0.01
+    },
+    {
+     "clf__C": 1
+    },
+    {
+     "clf__C": 0.01
+    }
+   ],
+   "seconds": 0.9
+  },
+  {
+   "feature_set": "B",
+   "scheme": "lco",
+   "model_key": "logreg_l1",
+   "model": "Logistic Regression (L1)",
+   "family": "linear",
+   "accuracy": 0.238462,
+   "macro_f1": 0.2059,
+   "balanced_assignment": 0.257692,
+   "params": [
+    {
+     "clf__C": 0.02
+    },
+    {
+     "clf__C": 0.2
+    },
+    {
+     "clf__C": 0.02
+    },
+    {
+     "clf__C": 0.02
+    },
+    {
+     "clf__C": 0.2
+    }
+   ],
+   "seconds": 0.8
+  },
+  {
+   "feature_set": "B",
+   "scheme": "lco",
+   "model_key": "lda",
+   "model": "Shrinkage LDA",
+   "family": "linear",
+   "accuracy": 0.246154,
+   "macro_f1": 0.2471,
+   "balanced_assignment": 0.273077,
+   "params": [
+    {},
+    {},
+    {},
+    {},
+    {}
+   ],
+   "seconds": 0.1
+  },
+  {
+   "feature_set": "B",
+   "scheme": "lco",
+   "model_key": "svm_rbf",
+   "model": "SVM (RBF)",
+   "family": "kernel",
+   "accuracy": 0.326923,
+   "macro_f1": 0.3138,
+   "balanced_assignment": 0.261538,
+   "params": [
+    {
+     "clf__C": 1,
+     "clf__gamma": "scale"
+    },
+    {
+     "clf__C": 0.1,
+     "clf__gamma": "scale"
+    },
+    {
+     "clf__C": 1,
+     "clf__gamma": "scale"
+    },
+    {
+     "clf__C": 1,
+     "clf__gamma": "scale"
+    },
+    {
+     "clf__C": 1,
+     "clf__gamma": "scale"
+    }
+   ],
+   "seconds": 0.7
+  },
+  {
+   "feature_set": "B",
+   "scheme": "lco",
+   "model_key": "svm_linear",
+   "model": "SVM (linear)",
+   "family": "kernel",
+   "accuracy": 0.238462,
+   "macro_f1": 0.238,
+   "balanced_assignment": 0.226923,
+   "params": [
+    {
+     "clf__C": 0.0001
+    },
+    {
+     "clf__C": 0.01
+    },
+    {
+     "clf__C": 0.0001
+    },
+    {
+     "clf__C": 0.01
+    },
+    {
+     "clf__C": 0.0001
+    }
+   ],
+   "seconds": 0.3
+  },
+  {
+   "feature_set": "B",
+   "scheme": "lco",
+   "model_key": "knn",
+   "model": "k-NN",
+   "family": "instance",
+   "accuracy": 0.292308,
+   "macro_f1": 0.2837,
+   "balanced_assignment": 0.269231,
+   "params": [
+    {
+     "clf__n_neighbors": 31
+    },
+    {
+     "clf__n_neighbors": 15
+    },
+    {
+     "clf__n_neighbors": 31
+    },
+    {
+     "clf__n_neighbors": 15
+    },
+    {
+     "clf__n_neighbors": 15
+    }
+   ],
+   "seconds": 0.2
+  },
+  {
+   "feature_set": "B",
+   "scheme": "lco",
+   "model_key": "gnb",
+   "model": "Gaussian Naive Bayes",
+   "family": "probabilistic",
+   "accuracy": 0.261538,
+   "macro_f1": 0.2556,
+   "balanced_assignment": 0.25,
+   "params": [
+    {},
+    {},
+    {},
+    {},
+    {}
+   ],
+   "seconds": 0.0
+  },
+  {
+   "feature_set": "B",
+   "scheme": "lco",
+   "model_key": "pca_lr",
+   "model": "PCA + Logistic Regression",
+   "family": "pca",
+   "accuracy": 0.238462,
+   "macro_f1": 0.238,
+   "balanced_assignment": 0.253846,
+   "params": [
+    {
+     "clf__C": 1,
+     "pca__n_components": 20
+    },
+    {
+     "clf__C": 1,
+     "pca__n_components": 20
+    },
+    {
+     "clf__C": 1,
+     "pca__n_components": 20
+    },
+    {
+     "clf__C": 1,
+     "pca__n_components": 40
+    },
+    {
+     "clf__C": 0.01,
+     "pca__n_components": 40
+    }
+   ],
+   "seconds": 1.6
+  },
+  {
+   "feature_set": "B",
+   "scheme": "lco",
+   "model_key": "pca_svm",
+   "model": "PCA + SVM (RBF)",
+   "family": "pca",
+   "accuracy": 0.323077,
+   "macro_f1": 0.3123,
+   "balanced_assignment": 0.280769,
+   "params": [
+    {
+     "clf__C": 0.1,
+     "pca__n_components": 5
+    },
+    {
+     "clf__C": 1,
+     "pca__n_components": 10
+    },
+    {
+     "clf__C": 1,
+     "pca__n_components": 20
+    },
+    {
+     "clf__C": 1,
+     "pca__n_components": 10
+    },
+    {
+     "clf__C": 1,
+     "pca__n_components": 20
+    }
+   ],
+   "seconds": 1.2
+  },
+  {
+   "feature_set": "B",
+   "scheme": "lco",
+   "model_key": "anova_lr",
+   "model": "ANOVA top-k + Logistic Regression",
+   "family": "selection",
+   "accuracy": 0.280769,
+   "macro_f1": 0.2751,
+   "balanced_assignment": 0.280769,
+   "params": [
+    {
+     "clf__C": 1,
+     "sel__k": 5
+    },
+    {
+     "clf__C": 0.01,
+     "sel__k": 10
+    },
+    {
+     "clf__C": 0.01,
+     "sel__k": 25
+    },
+    {
+     "clf__C": 0.01,
+     "sel__k": 10
+    },
+    {
+     "clf__C": 1,
+     "sel__k": 5
+    }
+   ],
+   "seconds": 1.6
+  },
+  {
+   "feature_set": "B",
+   "scheme": "lco",
+   "model_key": "mlp",
+   "model": "Neural network (MLP)",
+   "family": "neural",
+   "accuracy": 0.207692,
+   "macro_f1": 0.1988,
+   "balanced_assignment": 0.230769,
+   "params": [
+    {
+     "clf__alpha": 0.01,
+     "clf__hidden_layer_sizes": [
+      32
+     ]
+    },
+    {
+     "clf__alpha": 1.0,
+     "clf__hidden_layer_sizes": [
+      128,
+      64
+     ]
+    },
+    {
+     "clf__alpha": 1.0,
+     "clf__hidden_layer_sizes": [
+      32
+     ]
+    },
+    {
+     "clf__alpha": 0.01,
+     "clf__hidden_layer_sizes": [
+      32
+     ]
+    },
+    {
+     "clf__alpha": 0.01,
+     "clf__hidden_layer_sizes": [
+      32
+     ]
+    }
+   ],
+   "seconds": 4.3
+  },
+  {
+   "feature_set": "B",
+   "scheme": "lco",
+   "model_key": "random_forest",
+   "model": "Random Forest",
+   "family": "trees",
+   "accuracy": 0.257692,
+   "macro_f1": 0.2571,
+   "balanced_assignment": 0.273077,
+   "params": [
+    {
+     "min_samples_leaf": 5
+    },
+    {
+     "min_samples_leaf": 5
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 1
+    }
+   ],
+   "seconds": 18.3
+  },
+  {
+   "feature_set": "B",
+   "scheme": "lco",
+   "model_key": "extra_trees",
+   "model": "Extra Trees",
+   "family": "trees",
+   "accuracy": 0.280769,
+   "macro_f1": 0.2808,
+   "balanced_assignment": 0.242308,
+   "params": [
+    {
+     "min_samples_leaf": 5
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 1
+    },
+    {
+     "min_samples_leaf": 5
+    },
+    {
+     "min_samples_leaf": 5
+    }
+   ],
+   "seconds": 12.2
+  },
+  {
+   "feature_set": "B",
+   "scheme": "lco",
+   "model_key": "adaboost",
+   "model": "AdaBoost",
+   "family": "boosting",
+   "accuracy": 0.269231,
+   "macro_f1": 0.2639,
+   "balanced_assignment": 0.242308,
+   "params": [
+    {
+     "learning_rate": 0.5,
+     "n_estimators": 200
+    },
+    {
+     "learning_rate": 0.1,
+     "n_estimators": 200
+    },
+    {
+     "learning_rate": 0.1,
+     "n_estimators": 200
+    },
+    {
+     "learning_rate": 0.5,
+     "n_estimators": 200
+    },
+    {
+     "learning_rate": 0.1,
+     "n_estimators": 200
+    }
+   ],
+   "seconds": 16.9
+  },
+  {
+   "feature_set": "B",
+   "scheme": "lco",
+   "model_key": "hist_gb",
+   "model": "Gradient Boosting (HistGB)",
+   "family": "boosting",
+   "accuracy": 0.303846,
+   "macro_f1": 0.3046,
+   "balanced_assignment": 0.296154,
+   "params": [
+    {
+     "max_depth": 2,
+     "max_iter": 150
+    },
+    {
+     "max_depth": 2,
+     "max_iter": 150
+    },
+    {
+     "max_depth": 2,
+     "max_iter": 150
+    },
+    {
+     "max_depth": 3,
+     "max_iter": 150
+    },
+    {
+     "max_depth": 2,
+     "max_iter": 150
+    }
+   ],
+   "seconds": 12.9
+  },
+  {
+   "feature_set": "B",
+   "scheme": "lco",
+   "model_key": "xgboost",
+   "model": "XGBoost",
+   "family": "boosting",
+   "accuracy": 0.261538,
+   "macro_f1": 0.2631,
+   "balanced_assignment": 0.280769,
+   "params": [
+    {
+     "est__max_depth": 2,
+     "est__n_estimators": 200
+    },
+    {
+     "est__max_depth": 2,
+     "est__n_estimators": 200
+    },
+    {
+     "est__max_depth": 2,
+     "est__n_estimators": 200
+    },
+    {
+     "est__max_depth": 2,
+     "est__n_estimators": 200
+    },
+    {
+     "est__max_depth": 2,
+     "est__n_estimators": 200
+    }
+   ],
+   "seconds": 5.4
+  },
+  {
+   "feature_set": "B",
+   "scheme": "lco",
+   "model_key": "lightgbm",
+   "model": "LightGBM",
+   "family": "boosting",
+   "accuracy": 0.269231,
+   "macro_f1": 0.2688,
+   "balanced_assignment": 0.307692,
+   "params": [
+    {
+     "n_estimators": 200,
+     "num_leaves": 4
+    },
+    {
+     "n_estimators": 200,
+     "num_leaves": 8
+    },
+    {
+     "n_estimators": 200,
+     "num_leaves": 4
+    },
+    {
+     "n_estimators": 200,
+     "num_leaves": 4
+    },
+    {
+     "n_estimators": 200,
+     "num_leaves": 8
+    }
+   ],
+   "seconds": 4.5
+  },
+  {
+   "feature_set": "B",
+   "scheme": "lco",
+   "model_key": "catboost",
+   "model": "CatBoost",
+   "family": "boosting",
+   "accuracy": 0.284615,
+   "macro_f1": 0.2875,
+   "balanced_assignment": 0.284615,
+   "params": [
+    {
+     "depth": 6,
+     "iterations": 300
+    },
+    {
+     "depth": 4,
+     "iterations": 300
+    },
+    {
+     "depth": 6,
+     "iterations": 300
+    },
+    {
+     "depth": 4,
+     "iterations": 300
+    },
+    {
+     "depth": 6,
+     "iterations": 300
+    }
+   ],
+   "seconds": 16.0
+  },
+  {
+   "feature_set": "B",
+   "scheme": "lco",
+   "model_key": "ensemble",
+   "model": "Soft-voting ensemble (5 models)",
+   "family": "ensemble",
+   "accuracy": 0.330769,
+   "macro_f1": 0.32,
+   "balanced_assignment": 0.273077,
+   "params": [],
+   "seconds": 0
+  }
+ ],
+ "threshold_bonferroni": 0.3346,
+ "n_model_set_combinations": 36,
+ "svm_sensitivity": [
+  {
+   "scheme": "loso",
+   "C": 0.1,
+   "gamma": "scale",
+   "accuracy": 0.315385
+  },
+  {
+   "scheme": "loso",
+   "C": 0.1,
+   "gamma": "0.003",
+   "accuracy": 0.292308
+  },
+  {
+   "scheme": "loso",
+   "C": 0.1,
+   "gamma": "0.03",
+   "accuracy": 0.288462
+  },
+  {
+   "scheme": "loso",
+   "C": 0.3,
+   "gamma": "scale",
+   "accuracy": 0.315385
+  },
+  {
+   "scheme": "loso",
+   "C": 0.3,
+   "gamma": "0.003",
+   "accuracy": 0.292308
+  },
+  {
+   "scheme": "loso",
+   "C": 0.3,
+   "gamma": "0.03",
+   "accuracy": 0.288462
+  },
+  {
+   "scheme": "loso",
+   "C": 1,
+   "gamma": "scale",
+   "accuracy": 0.357692
+  },
+  {
+   "scheme": "loso",
+   "C": 1,
+   "gamma": "0.003",
+   "accuracy": 0.296154
+  },
+  {
+   "scheme": "loso",
+   "C": 1,
+   "gamma": "0.03",
+   "accuracy": 0.361538
+  },
+  {
+   "scheme": "loso",
+   "C": 3,
+   "gamma": "scale",
+   "accuracy": 0.311538
+  },
+  {
+   "scheme": "loso",
+   "C": 3,
+   "gamma": "0.003",
+   "accuracy": 0.288462
+  },
+  {
+   "scheme": "loso",
+   "C": 3,
+   "gamma": "0.03",
+   "accuracy": 0.3
+  },
+  {
+   "scheme": "loso",
+   "C": 10,
+   "gamma": "scale",
+   "accuracy": 0.276923
+  },
+  {
+   "scheme": "loso",
+   "C": 10,
+   "gamma": "0.003",
+   "accuracy": 0.269231
+  },
+  {
+   "scheme": "loso",
+   "C": 10,
+   "gamma": "0.03",
+   "accuracy": 0.296154
+  },
+  {
+   "scheme": "lco",
+   "C": 0.1,
+   "gamma": "scale",
+   "accuracy": 0.311538
+  },
+  {
+   "scheme": "lco",
+   "C": 0.1,
+   "gamma": "0.003",
+   "accuracy": 0.265385
+  },
+  {
+   "scheme": "lco",
+   "C": 0.1,
+   "gamma": "0.03",
+   "accuracy": 0.319231
+  },
+  {
+   "scheme": "lco",
+   "C": 0.3,
+   "gamma": "scale",
+   "accuracy": 0.311538
+  },
+  {
+   "scheme": "lco",
+   "C": 0.3,
+   "gamma": "0.003",
+   "accuracy": 0.265385
+  },
+  {
+   "scheme": "lco",
+   "C": 0.3,
+   "gamma": "0.03",
+   "accuracy": 0.319231
+  },
+  {
+   "scheme": "lco",
+   "C": 1,
+   "gamma": "scale",
+   "accuracy": 0.346154
+  },
+  {
+   "scheme": "lco",
+   "C": 1,
+   "gamma": "0.003",
+   "accuracy": 0.292308
+  },
+  {
+   "scheme": "lco",
+   "C": 1,
+   "gamma": "0.03",
+   "accuracy": 0.3
+  },
+  {
+   "scheme": "lco",
+   "C": 3,
+   "gamma": "scale",
+   "accuracy": 0.265385
+  },
+  {
+   "scheme": "lco",
+   "C": 3,
+   "gamma": "0.003",
+   "accuracy": 0.269231
+  },
+  {
+   "scheme": "lco",
+   "C": 3,
+   "gamma": "0.03",
+   "accuracy": 0.25
+  },
+  {
+   "scheme": "lco",
+   "C": 10,
+   "gamma": "scale",
+   "accuracy": 0.246154
+  },
+  {
+   "scheme": "lco",
+   "C": 10,
+   "gamma": "0.003",
+   "accuracy": 0.273077
+  },
+  {
+   "scheme": "lco",
+   "C": 10,
+   "gamma": "0.03",
+   "accuracy": 0.253846
+  }
+ ],
+ "nested_selection": [
+  {
+   "pipeline": "RBF-SVM: feature set + C + gamma tuned",
+   "scheme": "loso",
+   "accuracy": 0.3,
+   "macro_f1": 0.2962,
+   "balanced_assignment": 0.246154,
+   "blocks_chosen": {
+    "ratios + asymmetry | subject z": 3,
+    "log relative | none": 3,
+    "relative | none": 3,
+    "log power | subject z": 2,
+    "ratios + asymmetry | none": 2
+   }
+  },
+  {
+   "pipeline": "RBF-SVM: feature set + C + gamma tuned",
+   "scheme": "lco",
+   "accuracy": 0.269231,
+   "macro_f1": 0.2607,
+   "balanced_assignment": null,
+   "blocks_chosen": {
+    "log relative | none": 2,
+    "relative | none": 2,
+    "ratios + asymmetry | subject z": 1
+   }
+  },
+  {
+   "pipeline": "k-NN: feature set + k tuned",
+   "scheme": "loso",
+   "accuracy": 0.273077,
+   "macro_f1": 0.2448,
+   "balanced_assignment": 0.269231,
+   "blocks_chosen": {
+    "ratios + asymmetry | subject z": 3,
+    "log relative | none": 3,
+    "relative | none": 2,
+    "ratios + asymmetry | none": 2,
+    "log power | subject z": 1,
+    "EC-baseline dB | none": 1,
+    "engineered 245 | none": 1
+   }
+  },
+  {
+   "pipeline": "k-NN: feature set + k tuned",
+   "scheme": "lco",
+   "accuracy": 0.296154,
+   "macro_f1": 0.2793,
+   "balanced_assignment": null,
+   "blocks_chosen": {
+    "log relative | none": 4,
+    "engineered 245 | none": 1
+   }
+  },
+  {
+   "pipeline": "Logistic Regression: feature set + C tuned",
+   "scheme": "loso",
+   "accuracy": 0.269231,
+   "macro_f1": 0.2673,
+   "balanced_assignment": 0.261538,
+   "blocks_chosen": {
+    "log relative | none": 4,
+    "log power | none": 2,
+    "engineered 245 | none": 2,
+    "log relative | subject z": 2,
+    "log power | subject z": 1,
+    "ratios + asymmetry | none": 1,
+    "EC-baseline dB | none": 1
+   }
+  },
+  {
+   "pipeline": "Logistic Regression: feature set + C tuned",
+   "scheme": "lco",
+   "accuracy": 0.234615,
+   "macro_f1": 0.2327,
+   "balanced_assignment": null,
+   "blocks_chosen": {
+    "relative | none": 2,
+    "ratios + asymmetry | subject z": 1,
+    "log relative | subject z": 1,
+    "log relative | none": 1
+   }
+  },
+  {
+   "pipeline": "RBF-SVM on set B only: C + gamma tuned",
+   "scheme": "loso",
+   "accuracy": 0.323077,
+   "macro_f1": 0.3236,
+   "balanced_assignment": 0.342308,
+   "blocks_chosen": {
+    "relative | none": 13
+   }
+  },
+  {
+   "pipeline": "RBF-SVM on set B only: C + gamma tuned",
+   "scheme": "lco",
+   "accuracy": 0.326923,
+   "macro_f1": 0.3138,
+   "balanced_assignment": null,
+   "blocks_chosen": {
+    "relative | none": 5
+   }
+  }
+ ],
+ "permutation": [
+  {
+   "name": "Set B: RBF-SVM (C=1), relative power",
+   "observed": 0.357692,
+   "p": 0.001,
+   "n_perm": 1000,
+   "null_mean": 0.2494,
+   "null_p95": 0.3,
+   "null_max": 0.3308,
+   "hist": {
+    "counts": [
+     0,
+     0,
+     0,
+     1,
+     4,
+     4,
+     12,
+     28,
+     35,
+     77,
+     88,
+     145,
+     150,
+     98,
+     126,
+     71,
+     64,
+     55,
+     21,
+     15,
+     5,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "edges": [
+     0.12,
+     0.13,
+     0.14,
+     0.15,
+     0.16,
+     0.17,
+     0.18,
+     0.19,
+     0.2,
+     0.21,
+     0.22,
+     0.23,
+     0.24,
+     0.25,
+     0.26,
+     0.27,
+     0.28,
+     0.29,
+     0.3,
+     0.31,
+     0.32,
+     0.33,
+     0.34,
+     0.35,
+     0.36,
+     0.37,
+     0.38,
+     0.39,
+     0.4,
+     0.41
+    ]
+   }
+  },
+  {
+   "name": "Set A: RBF-SVM (C=1)",
+   "observed": 0.280769,
+   "p": 0.1927,
+   "n_perm": 300,
+   "null_mean": 0.2474,
+   "null_p95": 0.3,
+   "null_max": 0.3115,
+   "hist": {
+    "counts": [
+     0,
+     0,
+     1,
+     0,
+     1,
+     5,
+     10,
+     10,
+     15,
+     23,
+     23,
+     34,
+     35,
+     26,
+     45,
+     15,
+     27,
+     22,
+     5,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "edges": [
+     0.12,
+     0.13,
+     0.14,
+     0.15,
+     0.16,
+     0.17,
+     0.18,
+     0.19,
+     0.2,
+     0.21,
+     0.22,
+     0.23,
+     0.24,
+     0.25,
+     0.26,
+     0.27,
+     0.28,
+     0.29,
+     0.3,
+     0.31,
+     0.32,
+     0.33,
+     0.34,
+     0.35,
+     0.36,
+     0.37,
+     0.38,
+     0.39,
+     0.4,
+     0.41
+    ]
+   }
+  },
+  {
+   "name": "Set A: Logistic Regression (C=0.01)",
+   "observed": 0.242308,
+   "p": 0.6312,
+   "n_perm": 300,
+   "null_mean": 0.2493,
+   "null_p95": 0.3,
+   "null_max": 0.3385,
+   "hist": {
+    "counts": [
+     0,
+     0,
+     0,
+     1,
+     1,
+     2,
+     6,
+     9,
+     14,
+     26,
+     18,
+     34,
+     44,
+     33,
+     38,
+     21,
+     23,
+     16,
+     10,
+     1,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "edges": [
+     0.12,
+     0.13,
+     0.14,
+     0.15,
+     0.16,
+     0.17,
+     0.18,
+     0.19,
+     0.2,
+     0.21,
+     0.22,
+     0.23,
+     0.24,
+     0.25,
+     0.26,
+     0.27,
+     0.28,
+     0.29,
+     0.3,
+     0.31,
+     0.32,
+     0.33,
+     0.34,
+     0.35,
+     0.36,
+     0.37,
+     0.38,
+     0.39,
+     0.4,
+     0.41
+    ]
+   }
+  }
+ ],
+ "binomial": {
+  "best_fixed_config_p": 7.293054738305556e-05
+ },
+ "pitfalls": [
+  {
+   "name": "Row-level random 5-fold (each channel row a sample)",
+   "kind": "leaky",
+   "accuracy": 0.3382
+  },
+  {
+   "name": "Row-level, rows of one trial kept together",
+   "kind": "correct",
+   "accuracy": 0.2607
+  },
+  {
+   "name": "Top-10 features picked on ALL data, then 10-fold CV",
+   "kind": "leaky",
+   "accuracy": 0.3446
+  },
+  {
+   "name": "Same, with randomly shuffled labels (pure noise)",
+   "kind": "leaky",
+   "accuracy": 0.308
+  },
+  {
+   "name": "Top-10 selection inside each fold",
+   "kind": "correct",
+   "accuracy": 0.3008
+  },
+  {
+   "name": "Trial-level 10-fold without per-subject normalisation (LR)",
+   "kind": "biased",
+   "accuracy": 0.180769
+  },
+  {
+   "name": "Best ablation configuration, quoted as if chosen in advance",
+   "kind": "optimistic",
+   "accuracy": 0.357692
+  },
+  {
+   "name": "Same SVM family, feature set + hyper-parameters chosen inside CV",
+   "kind": "correct",
+   "accuracy": 0.3
+  }
+ ],
+ "ratings_models": [
+  {
+   "inputs": "rating (raw)",
+   "model": "Logistic Regression",
+   "accuracy": 0.446154,
+   "balanced_assignment": 0.484615
+  },
+  {
+   "inputs": "rating (raw)",
+   "model": "Random Forest",
+   "accuracy": 0.492308,
+   "balanced_assignment": 0.480769
+  },
+  {
+   "inputs": "rating (z within subject)",
+   "model": "Logistic Regression",
+   "accuracy": 0.511538,
+   "balanced_assignment": 0.484615
+  },
+  {
+   "inputs": "rating (z within subject)",
+   "model": "Random Forest",
+   "accuracy": 0.511538,
+   "balanced_assignment": 0.523077
+  },
+  {
+   "inputs": "EEG set A + rating z",
+   "model": "Logistic Regression",
+   "accuracy": 0.338462,
+   "balanced_assignment": 0.338462
+  },
+  {
+   "inputs": "EEG set A + rating z",
+   "model": "Random Forest",
+   "accuracy": 0.338462,
+   "balanced_assignment": 0.357692
+  }
+ ],
+ "runtime_seconds": 1860.2
+}
